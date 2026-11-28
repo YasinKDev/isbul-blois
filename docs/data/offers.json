@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T14:07:13+00:00",
+ "updated": "2026-11-28T19:19:12+00:00",
  "offers": [
   {
    "source": "francetravail",
@@ -765,6 +765,552 @@
    "uid": "jobijoba:1e428ee723901c982fdf46059827c34f",
    "distance_km": 0.0,
    "fp": "1bf3af1b940c16e6",
+   "first_seen": "2026-11-28"
+  },
+  {
+   "source": "francetravail",
+   "source_id": "216ZCTC",
+   "title": "Agent de Production (h/f) (H/F)",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/216ZCTC",
+   "company": "ADECCO",
+   "city": "Villebarou",
+   "postal_code": "41",
+   "lat": null,
+   "lon": null,
+   "contract": "Intérim",
+   "duration": "",
+   "salary": "",
+   "hours": "Temps plein",
+   "description": "Adecco, spécialiste du recrutement en CDD/CDI et intérim, recrute pour l'un de ses clients spécialisés en mécanique de précision, un(e):\nAGENT DE PRODUCTION(H/F)\nVos missions principales:\nEffectuer...",
+   "published": "2026-11-28",
+   "phone": "",
+   "extra": {
+    "origin": "France Travail"
+   },
+   "uid": "francetravail:216ZCTC",
+   "distance_km": 4.3,
+   "fp": "13705a8a10deeced",
+   "first_seen": "2026-11-28"
+  },
+  {
+   "source": "francetravail",
+   "source_id": "216XYLS",
+   "title": "Étancheur (H/F)",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/216XYLS",
+   "company": "PARTNAIRE",
+   "city": "Blois",
+   "postal_code": "41",
+   "lat": null,
+   "lon": null,
+   "contract": "Intérim",
+   "duration": "",
+   "salary": "",
+   "hours": "Temps plein",
+   "description": "Notre agence d'intérim recherche pour l'un de nos clients, entreprise spécialisée dans le bâtiment sur le bassin de Blois, un Étancheur BTP (H/F) pour une mission en intérim.\nPréparer et nettoyer...",
+   "published": "2026-11-27",
+   "phone": "",
+   "extra": {
+    "origin": "France Travail"
+   },
+   "uid": "francetravail:216XYLS",
+   "distance_km": 0.0,
+   "fp": "7a9608f9bb1370c5",
+   "also_on": [
+    {
+     "source": "hellowork",
+     "url": "https://www.hellowork.com/fr-fr/emplois/85947414.html"
+    }
+   ],
+   "first_seen": "2026-11-28"
+  },
+  {
+   "source": "francetravail",
+   "source_id": "9261926",
+   "title": "Cariste 2B-3-4-6-9 - Stars7 - Adr H/F",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9261926",
+   "company": "CRIT Intérim - Offres Premium",
+   "city": "Blois",
+   "postal_code": "41",
+   "lat": null,
+   "lon": null,
+   "contract": "Intérim",
+   "duration": "",
+   "salary": "",
+   "hours": "Non renseigné",
+   "description": "POSTE : Cariste 2B-3-4-6-9 - Stars7 - Adr H/F\nDESCRIPTION : L'antenne Crit CHINON est actuellement à la recherche de caristes (H/F) pour le compte de son client. \nVos missions seront : \n-...",
+   "published": "2026-11-27",
+   "phone": "",
+   "extra": {
+    "origin": "HELLOWORK"
+   },
+   "uid": "francetravail:9261926",
+   "distance_km": 0.0,
+   "fp": "7deb109e0d81e1bd",
+   "first_seen": "2026-11-28"
+  },
+  {
+   "source": "francetravail",
+   "source_id": "9220499",
+   "title": "Aide soignant (H/F)",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9220499",
+   "company": "Domino RH - Care Tours",
+   "city": "Blois",
+   "postal_code": "41",
+   "lat": null,
+   "lon": null,
+   "contract": "Intérim",
+   "duration": "",
+   "salary": "",
+   "hours": "Non renseigné",
+   "description": "Domino Assist'm Tours est à la recherche d'un/e Aide-Soignant(e) (H/F) pour l'un de ses clients pour une durée de 3 mois.\nL'activité de cet emploi s'exerce en équipe au sein de structures en contact...",
+   "published": "2026-11-26",
+   "phone": "",
+   "extra": {
+    "origin": "TALENTPLUG"
+   },
+   "uid": "francetravail:9220499",
+   "distance_km": 0.0,
+   "fp": "3465cc165ca16be8",
+   "first_seen": "2026-11-28"
+  },
+  {
+   "source": "francetravail",
+   "source_id": "9177794",
+   "title": "Cuisinier H/F",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9177794",
+   "company": "",
+   "city": "Blois",
+   "postal_code": "41",
+   "lat": null,
+   "lon": null,
+   "contract": "Intérim",
+   "duration": "",
+   "salary": "",
+   "hours": "Non renseigné",
+   "description": "Votre quotidien chez nous : Nous recherchons un(e) cuisinier(e) expérimenté(e) pour travailler au sein d'un de nos restaurants basé d'une résidence sénior autonome à BloisVous serez accompagné par le...",
+   "published": "2026-11-25",
+   "phone": "",
+   "extra": {
+    "origin": "DIRECTEMPLOI"
+   },
+   "uid": "francetravail:9177794",
+   "distance_km": 0.0,
+   "fp": "5b577e078eeb1bbb",
+   "first_seen": "2026-11-28"
+  },
+  {
+   "source": "francetravail",
+   "source_id": "9150769",
+   "title": "Manoeuvre (H/F)",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9150769",
+   "company": "",
+   "city": "Blois",
+   "postal_code": "41",
+   "lat": null,
+   "lon": null,
+   "contract": "Intérim",
+   "duration": "",
+   "salary": "",
+   "hours": "Non renseigné",
+   "description": "Chez nous, le travail d'équipe n'est pas qu'une formule, c'est une véritable philosophie.\nSi vous êtes un(e) manoeuvre dynamique, prêt(e) à relever des défis et à contribuer à des projets variés,...",
+   "published": "2026-11-24",
+   "phone": "",
+   "extra": {
+    "origin": "DIRECTEMPLOI"
+   },
+   "uid": "francetravail:9150769",
+   "distance_km": 0.0,
+   "fp": "fc5b3951fff73266",
+   "first_seen": "2026-11-28"
+  },
+  {
+   "source": "francetravail",
+   "source_id": "9150756",
+   "title": "agent de conditionnement H/F",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9150756",
+   "company": "",
+   "city": "Blois",
+   "postal_code": "41",
+   "lat": null,
+   "lon": null,
+   "contract": "Intérim",
+   "duration": "",
+   "salary": "",
+   "hours": "Non renseigné",
+   "description": "Dans le cadre du développement de son activité, nous recherchons pour notre client, spécialisé dans le secteur du conditionnement, un agent de conditionnement à Blois\nVos missions\n- Assurer le...",
+   "published": "2026-11-24",
+   "phone": "",
+   "extra": {
+    "origin": "DIRECTEMPLOI"
+   },
+   "uid": "francetravail:9150756",
+   "distance_km": 0.0,
+   "fp": "41412181af566288",
+   "also_on": [
+    {
+     "source": "jobijoba",
+     "url": "https://www.jobijoba.com/fr/annonce/54/4927820c7ebce2a6a3291029eca28b2d"
+    }
+   ],
+   "first_seen": "2026-11-28"
+  },
+  {
+   "source": "francetravail",
+   "source_id": "9150684",
+   "title": "Aide-soignant DE H/F",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9150684",
+   "company": "",
+   "city": "Blois",
+   "postal_code": "41",
+   "lat": null,
+   "lon": null,
+   "contract": "Intérim",
+   "duration": "",
+   "salary": "",
+   "hours": "Non renseigné",
+   "description": "VITALIS Médical Blois, agence locale spécialisée dans l'intérim et le recrutement de professionnels de la santé, accompagne quotidiennement les établissements du Loir-et-Cher dans la recherche de...",
+   "published": "2026-11-24",
+   "phone": "",
+   "extra": {
+    "origin": "DIRECTEMPLOI"
+   },
+   "uid": "francetravail:9150684",
+   "distance_km": 0.0,
+   "fp": "d2139797b92ccaba",
+   "also_on": [
+    {
+     "source": "francetravail",
+     "url": "https://candidat.francetravail.fr/offres/recherche/detail/9150614"
+    }
+   ],
+   "first_seen": "2026-11-28"
+  },
+  {
+   "source": "francetravail",
+   "source_id": "9150782",
+   "title": "Cariste R485 H/F",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9150782",
+   "company": "",
+   "city": "Blois",
+   "postal_code": "41",
+   "lat": null,
+   "lon": null,
+   "contract": "Intérim",
+   "duration": "",
+   "salary": "",
+   "hours": "Non renseigné",
+   "description": "CRIT Blois recherche pour son client basé à Blois, un Cariste ayant le CACES R485 et R489 - 5. Vos missions :\n- Charger décharger les camions\n- Rangement des palettes\n- Préparation des commandes\n-...",
+   "published": "2026-11-24",
+   "phone": "",
+   "extra": {
+    "origin": "DIRECTEMPLOI"
+   },
+   "uid": "francetravail:9150782",
+   "distance_km": 0.0,
+   "fp": "c90ebeb2ab37ab3d",
+   "first_seen": "2026-11-28"
+  },
+  {
+   "source": "randstad",
+   "source_id": "307-BLS-0000480_03L",
+   "title": "AIDE SOIGNANT (F/H)",
+   "url": "https://www.randstad.fr/emploi/aide-soignant-fh_la-chaussee-saint-victor_307-bls-0000480_03l/",
+   "company": "Appel Medical",
+   "city": "La Chaussée-Saint-Victor",
+   "postal_code": "41260",
+   "lat": 47.6097,
+   "lon": 1.3599,
+   "contract": "CDD",
+   "duration": "3 mois",
+   "salary": "2241 €/mois",
+   "hours": "",
+   "description": "descriptif du postePrêt(e) à faire la différence comme Aide-soignant(e) (F/H) en établissement pour personnes âgées ?Au sein d'un établissement pour personnes âgées, vous contribuez chaque jour au confort, à la dignité et au bien-être des résident·e·s- Vous accompagnez les résident·e·s dans les gestes essentiels de la vie quotidienne avec attention et bienveillance- Vous réalisez les soins d'hygiène et de confort en respectant les protocoles établis- Vous",
+   "published": "2026-11-20",
+   "phone": "",
+   "extra": {
+    "secteur": "santé / social",
+    "agence": "Ag Appel médical Blois",
+    "marque": "appel medical"
+   },
+   "uid": "randstad:307-BLS-0000480_03L",
+   "distance_km": 3.2,
+   "fp": "c6a767004367a6ee",
+   "also_on": [
+    {
+     "source": "randstad",
+     "url": "https://www.randstad.fr/emploi/aide-soignant-fh_la-chaussee-saint-victor_307-bls-0000481_03l/"
+    },
+    {
+     "source": "randstad",
+     "url": "https://www.randstad.fr/emploi/aide-soignant-fh_la-chaussee-saint-victor_307-bls-r000232_10r/"
+    }
+   ],
+   "first_seen": "2026-11-28"
+  },
+  {
+   "source": "hellowork",
+   "source_id": "85908347",
+   "title": "Cariste H/F",
+   "url": "https://www.hellowork.com/fr-fr/emplois/85908347.html",
+   "company": "Partnaire",
+   "city": "Villebarou",
+   "postal_code": "41000",
+   "lat": null,
+   "lon": null,
+   "contract": "Intérim",
+   "duration": "",
+   "salary": "12,31 € / heure",
+   "hours": "Travail de jour",
+   "description": "Les missions du poste\n Partnaire, chercheur de talents en CDI, CDD et Intérim, vous propose de nombreuses opportunités d'emploi quel que soit votre métier, votre secteur d'activité et votre expérience.\nNotre agence Partnaire Blois recrute un Cariste CACES 5 (H/F). \nVous intégrez cette entreprise logistique se distingue par son rôle pivot dans la chaîne d'approvisionnement. \nSitué sur le secteur de Blois, notre client intervient pour une gestion experte de l'entreposage, de la préparation de commandes, de l'emballage, et de la distribution. Leur expertise s'étend à la gestion des retours et à des solutions de logistique inversée, garantissant une flexibilité et une réactivité indispensables dans le paysage commercial actuel. \nAu coeur du site logistique, vous réaliserez les opérations suivantes : \n- Réception et stockage des marchandises à l'aide du caces R489 catégorie 5, ( obligatoire) \n- Préparation de commandes à l'aide de l'informatique embarqué, \n- Préparation des expéditions, \nÉquipe du matin : 07h00 - 14h00 \nÉquipe d'après-midi : 14h00 - 21h00 \nUne fois par mois : début de poste le dimanche soir à minuit \nDisponibilité pour heures supplémentaires \nDisponibilité pour travail de nuit : 21h00 - 04h00 \n- Rémunération: 12.09EUR/h + prime \n- Poste à pourvoir en intérim \n- Caces R489 catégorie 5 obligatoire \nPlus qu'un clic pour postuler... Go !\n Le profil recherché\n Nos attentes vis-à-vis du candidat :Être ponctuel et respecter les horairesFaire preuve de dynamisme et d'implicationRemonter toute anomalie ou problème rencontré sur le siteMaintenir un rythme de travail conforme aux objectifsJustifier d'au minimum 1 an d'expérience avec le CACES 5Vous sera demandé avant la mission: Extrait de casier judiciaireCopie du CACES 5 valideMes avantages :- Une mutuelle santé / une prévoyance- Un CET, compte épargne temps qui rémunère votre épargne à 5%- Des indemnités de fin de mission à hauteur de 10%- Des chèques cadeaux parrainage jusqu'à 100 euros- Un comité d'entreprise dès le premier mois de mission\n Bienvenue chez Partnaire\n Partnaire, chercheur de talents en CDI, CDD et Intérim, vous propose de nombreuses opportunités d'emploi quel que soit votre métier, votre secteur d'activité et votre expérience.\n Mais aussi...\n CET, CSE, mutuelle",
+   "published": "2026-11-26",
+   "phone": "",
+   "extra": {
+    "employmentType": [
+     "TEMPORARY",
+     "FULL_TIME"
+    ]
+   },
+   "uid": "hellowork:85908347",
+   "distance_km": 4.3,
+   "fp": "54f4d1df6dcc1b65",
+   "first_seen": "2026-11-28"
+  },
+  {
+   "source": "hellowork",
+   "source_id": "85908163",
+   "title": "Agent Logistique Expédition H/F",
+   "url": "https://www.hellowork.com/fr-fr/emplois/85908163.html",
+   "company": "Partnaire",
+   "city": "La Chapelle-Vendômoise",
+   "postal_code": "41330",
+   "lat": null,
+   "lon": null,
+   "contract": "Intérim",
+   "duration": "",
+   "salary": "12,31 - 13 € / heure",
+   "hours": "Travail de jour",
+   "description": "Les missions du poste\n Partnaire, chercheur de talents en CDI, CDD et Intérim, vous propose de nombreuses opportunités d'emploi quel que soit votre métier, votre secteur d'activité et votre expérience.\nPartnaire Blois recrute pour son client, industrie spécialisée dans l'agroalimentaire, un technicien expédition. Notre client est une société avec plus de 50 ans d'expérience en conception de produits de nutrition animale. Le groupe possède 4 usines pour approvisionner les plus de 70 pays où ils sont présents. \nPiloter les installations automatisées à l'aide d'outils de supervision, afin de réaliser les opérations d'expédition des produits finis \n· Réaliser les opérations d'expédition en mode semi-automatique de chargement par le biais d'un chariot élévateur \n· Alimenter les équipements de la zone en consommables (palettes, film rétractable, étiquettes, ...) \n· Réaliser des opérations administratives d'expédition à l'aide d'outils informatiques \n· Réaliser des inventaires \nInformations complémentaires : \n-Poste à pourvoir en 3x8 : 06h-14h30 / 14h-22h / 22h-06h \n-Lieu : La Chapelle Vendômoise \n-Rémunération : 12,31EUR/h + 1EUR/h de 13ème mois + prime d'équipe...\n Le profil recherché\n Compétences requises : conduite de chariots (CACES 1B et 3) outils informatiques, maintenance de 1er niveau, esprit d'équipe, rigueur, autonomie, expérience en industrie souhaitéeMes avantages :- Une mutuelle santé / une prévoyance- Un CET, compte épargne temps qui rémunère votre épargne à 5%- Des indemnités de fin de mission à hauteur de 10%- Des chèques cadeaux parrainage jusqu'à 100 euros- Un comité d'entreprise dès le premier mois de mission\n Bienvenue chez Partnaire\n Partnaire, chercheur de talents en CDI, CDD et Intérim, vous propose de nombreuses opportunités d'emploi quel que soit votre métier, votre secteur d'activité et votre expérience.\n Mais aussi...\n CSE - CET - Mutuelle",
+   "published": "2026-11-26",
+   "phone": "",
+   "extra": {
+    "employmentType": [
+     "TEMPORARY",
+     "FULL_TIME"
+    ]
+   },
+   "uid": "hellowork:85908163",
+   "distance_km": 12.6,
+   "fp": "b181c38f90aed0ee",
+   "first_seen": "2026-11-28"
+  },
+  {
+   "source": "meteojob",
+   "source_id": "58059259",
+   "title": "Tourneur fraiseur (H/F)",
+   "url": "https://www.meteojob.com/jobs/58059259",
+   "company": "Manpower",
+   "city": "Menars",
+   "postal_code": "41500",
+   "lat": 47.64265,
+   "lon": 1.4077,
+   "contract": "Intérim",
+   "duration": "",
+   "salary": "12,31 € - 13 € par heure",
+   "hours": "Temps Plein",
+   "description": "Manpower BLOIS recherche pour son client, un acteur du secteur des Industries manufacturières et production, un Tourneur fraiseur (H/F)\n- Lire les consignes affichées.\n- Vérifier l'ordre de fabrication.\n- Contrôler le matériel de contrôle.\n- Vérifier les niveaux d'huile.\n- Lire le dossier technique.\n- Alimenter la machine en pièces.\n- Réaliser le contrôle croisé des pièces.\n- Saisir les informations sur S.A.P.\n- Formation en usinage ? CAP/BEP/Bac Pro/BTS en productique ou technicien d'usinage.\n- Expérience en tournage/fraisage ? Réglages, montage d'outils, usinage et contrôle.\n- Maîtrise du contrôle ? Pied à coulisse, micromètre, comparateur.\n- Lecture de plans ? Interprétation des cotes et tolérances.\n- Rigueur et précision ? Respect des tolérances et qualité des pièces.\n- Autonomie ? Réglages machine et choix des outils.\n- Travail en équipe ? Coordination avec production et qualité.\nCe poste vous intéresse n'hésitez plus et venez rejoindre Manpower.\nLes avantages Manpower\n- Comité d'entreprise attractif : chèques vacances, remboursement location vacances, voyages, chèques cadeaux, remboursement sport et culture, billetterie, courts séjours et week-ends.\n- Mutuelle et prévoyance.\n- Location de véhicule.\n- Application Mon Manpower pour suivre vos missions.\n- Compte épargne rémunéré à 8% bruts annuels pour placer vos IFM, 13e mois.\n- Parrainage : 150 euros pour vous (selon règlement en vigueur).\nDans le cadre de sa politique diversité, Manpower étudie, à compétences égales, toutes candidatures dont celles de personnes en situation de handicap\n12,31 à 13 € par heure",
+   "published": "2026-11-27",
+   "phone": "",
+   "extra": {
+    "jobs": [
+     "Tourneur Fraiseur (H/F)"
+    ]
+   },
+   "uid": "meteojob:58059259",
+   "distance_km": 8.3,
+   "fp": "53f6e78c9381074c",
+   "first_seen": "2026-11-28"
+  },
+  {
+   "source": "meteojob",
+   "source_id": "58059281",
+   "title": "Maçon (H/F)",
+   "url": "https://www.meteojob.com/jobs/58059281",
+   "company": "Manpower",
+   "city": "Vineuil",
+   "postal_code": "41350",
+   "lat": 47.5838,
+   "lon": 1.37601,
+   "contract": "Intérim",
+   "duration": "",
+   "salary": "12,5 € - 13,5 € par heure",
+   "hours": "Temps Plein",
+   "description": "Manpower BLOIS recherche pour son client, une entreprise locale reconnue pour son savoir-faire dans le domaine de la maçonnerie, un Maçon (H/F). Au sein d'une équipe expérimentée, vous serez amené à :\n- Réaliser des travaux de maçonnerie traditionnelle.\n- Pose clôture et portal\n- Effectuer le montage de murs en briques, parpaings ou autres matériaux.\n- Préparer et appliquer les mortiers, enduits et bétons.\n- Participer aux travaux de rénovation et de construction neuve.\n- Veiller au respect des consignes de sécurité sur chantier.\n- Vous justifiez d'une première expérience réussie en maçonnerie.\n- Vous êtes rigoureux, autonome et appréciez le travail en équipe.\n- Vous savez lire des plans simples et respecter les consignes techniques.\n- Le permis B serait un plus pour vous déplacer sur les différents chantiers.\nCe poste vous intéresse n'hésitez plus et venez rejoindre Manpower.\nLes avantages Manpower\n- Comité d'entreprise attractif : chèques vacances, remboursement location vacances, voyages, chèques cadeaux, remboursement sport et culture, billetterie, courts séjours et week-ends.\n- Mutuelle et prévoyance.\n- Location de véhicule.\n- Application Mon Manpower pour suivre vos missions.\n- Compte épargne rémunéré à 8% bruts annuels pour placer vos IFM, 13e mois.\n- Parrainage : 150 euros pour vous (selon règlement en vigueur).\nDans le cadre de sa politique diversité, Manpower étudie, à compétences égales, toutes candidatures dont celles de personnes en situation de handicap\n12,5 à 13,5 € par heure",
+   "published": "2026-11-27",
+   "phone": "",
+   "extra": {
+    "jobs": [
+     "Maçon (H/F)",
+     "Ouvrier de la maçonnerie (H/F)"
+    ]
+   },
+   "uid": "meteojob:58059281",
+   "distance_km": 3.0,
+   "fp": "c0de314c048657be",
+   "first_seen": "2026-11-28"
+  },
+  {
+   "source": "jobijoba",
+   "source_id": "1dc9f2b1921ad985f13da37d999d94b4",
+   "title": "Cariste Manutentionaire",
+   "url": "https://www.jobijoba.com/fr/annonce/54/1dc9f2b1921ad985f13da37d999d94b4",
+   "company": "CRIT BLOIS",
+   "city": "Blois",
+   "postal_code": "",
+   "lat": null,
+   "lon": null,
+   "contract": "Intérim",
+   "duration": "",
+   "salary": "",
+   "hours": "",
+   "description": "A propos de l'entreprise :\nEnvie d'explorer de nouvelles opportunités ?\nChez Crit, nous vous accompagnons dans chaque étape de votre parcours professionnel. Nous proposons des missions en CDI, CDD, CDI Intérimaire et Intérim dans de nombreux secteurs partout en France.\nAvec plus de 400 offres publiées chaque jour sur crit-job, vous trouverez forcément un poste adapté à votre talent.\nEngagés pour l'inclusion, nous ouvrons tous nos emplois aux candidats en situation de handicap. Prêt(e) à nous rejoindre ?\nA propos du poste :\nDans le cadre de son développement, nous recherchons pour notre client, spécialisé dans la transformation des grains, un Cariste manutentionnaire H/F titulaire des CACES 1B et 3.\nVos missions\n- Assurer la fabrication : réception des matières premières, suivi de production, chargement des camions\n- Conduire les chariots élévateurs CACES 1B et 3 pour l'approvisionnement et la gestion des flux\n- Contrôler la qualité et la conformité des produits\n- Surveiller, régler et ajuster les machines selon les procédures\n- Signaler les anomalies et participer à la maintenance de 1er niveau\n- Respecter les règles QHSE, porter les EPI, contribuer à la propreté et à la sécurité du site\n- Participer au nettoyage et à l'entretien des installations\nProfil recherché :",
+   "published": "2026-11-23",
+   "phone": "",
+   "extra": {
+    "metier": "Cariste",
+    "first_published": "2026-11-23"
+   },
+   "uid": "jobijoba:1dc9f2b1921ad985f13da37d999d94b4",
+   "distance_km": 0.0,
+   "fp": "71a026e39f71c11a",
+   "first_seen": "2026-11-28"
+  },
+  {
+   "source": "jobijoba",
+   "source_id": "61b9c974a5382a994affd2da1c0b6522",
+   "title": "Responsable du service de la commande publique F/H",
+   "url": "https://www.jobijoba.com/fr/annonce/54/61b9c974a5382a994affd2da1c0b6522",
+   "company": "Agglopolys",
+   "city": "Blois",
+   "postal_code": "",
+   "lat": null,
+   "lon": null,
+   "contract": "",
+   "duration": "",
+   "salary": "",
+   "hours": "",
+   "description": "Offres d’emploi de la Ville de Blois, de la Communauté d’agglomération de Blois et du CIAS du Blaisois Responsable du service de la commande publique F/H",
+   "published": "2026-11-27",
+   "phone": "",
+   "extra": {},
+   "uid": "jobijoba:61b9c974a5382a994affd2da1c0b6522",
+   "distance_km": 0.0,
+   "fp": "7cc8315fcf1ae0a3",
+   "first_seen": "2026-11-28"
+  },
+  {
+   "source": "jobijoba",
+   "source_id": "5571bebebe5af046e15a9f47dfa20cfc",
+   "title": "Directeur Production Et Méthodes (H/F)",
+   "url": "https://www.jobijoba.com/fr/annonce/54/5571bebebe5af046e15a9f47dfa20cfc",
+   "company": "Joveo",
+   "city": "Blois",
+   "postal_code": "",
+   "lat": null,
+   "lon": null,
+   "contract": "",
+   "duration": "",
+   "salary": "",
+   "hours": "",
+   "description": "De transition, et évaluation d'expert.E.S, cadres et dirigeant.E.S, recherche pour son client suite à une création de poste un Directeur Production -Méthodes",
+   "published": "2026-11-28",
+   "phone": "",
+   "extra": {
+    "metier": "Directeur de production"
+   },
+   "uid": "jobijoba:5571bebebe5af046e15a9f47dfa20cfc",
+   "distance_km": 0.0,
+   "fp": "663e50e0b3a81605",
+   "also_on": [
+    {
+     "source": "jobijoba",
+     "url": "https://www.jobijoba.com/fr/annonce/54/239f8c0a78aabcd3634a36c31e469684"
+    }
+   ],
+   "first_seen": "2026-11-28"
+  },
+  {
+   "source": "jobijoba",
+   "source_id": "e62ed1e6a6fb10c1e3f993963927e8ae",
+   "title": "Opérateur Chocolaterie H/F",
+   "url": "https://www.jobijoba.com/fr/annonce/54/e62ed1e6a6fb10c1e3f993963927e8ae",
+   "company": "CRIT BLOIS",
+   "city": "Blois",
+   "postal_code": "",
+   "lat": null,
+   "lon": null,
+   "contract": "Intérim",
+   "duration": "",
+   "salary": "",
+   "hours": "",
+   "description": "Poste : Dans le cadre du développement de son activité, nous recherchons pour notre client, spécialisé dans le secteur de l'agroalimentaire, un opérateur .",
+   "published": "2026-11-25",
+   "phone": "",
+   "extra": {
+    "metier": "Agroalimentaire"
+   },
+   "uid": "jobijoba:e62ed1e6a6fb10c1e3f993963927e8ae",
+   "distance_km": 0.0,
+   "fp": "46fa70c4ff64d897",
+   "first_seen": "2026-11-28"
+  },
+  {
+   "source": "jobijoba",
+   "source_id": "686b8d82fcdabbe8206090dc35091206",
+   "title": "Responsable logistique H/F",
+   "url": "https://www.jobijoba.com/fr/annonce/54/686b8d82fcdabbe8206090dc35091206",
+   "company": "Aderim",
+   "city": "Blois",
+   "postal_code": "",
+   "lat": null,
+   "lon": null,
+   "contract": "",
+   "duration": "",
+   "salary": "De 13,5 € à 15,56 € de l'heure",
+   "hours": "",
+   "description": "Vous pouvez enfin remplacer ponctuellement un préparateur ou un magasinier pour assurer la continuité de l'activité.",
+   "published": "2026-11-25",
+   "phone": "",
+   "extra": {
+    "metier": "Responsable logistique"
+   },
+   "uid": "jobijoba:686b8d82fcdabbe8206090dc35091206",
+   "distance_km": 0.0,
+   "fp": "3b66a6b63880dff2",
+   "first_seen": "2026-11-28"
+  },
+  {
+   "source": "jobijoba",
+   "source_id": "2dbdca4be64ea13c55bea4a775d434dc",
+   "title": "Directeur Franchisé indépendant ALM Intérim H-F",
+   "url": "https://www.jobijoba.com/fr/annonce/54/2dbdca4be64ea13c55bea4a775d434dc",
+   "company": "",
+   "city": "Blois",
+   "postal_code": "",
+   "lat": null,
+   "lon": null,
+   "contract": "Intérim",
+   "duration": "",
+   "salary": "",
+   "hours": "",
+   "description": "vers la réussite de ses entrepreneurs. Le réseau accompagne les entreprises dans leurs recrutements et les candidats dans leur parcours professionnel, tout en",
+   "published": "2026-11-27",
+   "phone": "",
+   "extra": {
+    "metier": "Franchisé"
+   },
+   "uid": "jobijoba:2dbdca4be64ea13c55bea4a775d434dc",
+   "distance_km": 0.0,
+   "fp": "30cc3a6bd820ec98",
    "first_seen": "2026-11-28"
   },
   {
