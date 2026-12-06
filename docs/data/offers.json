@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T14:22:34+00:00",
+ "updated": "2026-12-06T19:41:33+00:00",
  "offers": [
   {
    "source": "francetravail",
@@ -354,6 +354,317 @@
    "uid": "jobijoba:26231be6ad8877fdcd27310934e2d51d",
    "distance_km": 0.0,
    "fp": "51c9e7a31b58bf98",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "source": "francetravail",
+   "source_id": "9548020",
+   "title": "MECANICIEN H/F",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9548020",
+   "company": "",
+   "city": "Blois",
+   "postal_code": "41",
+   "lat": null,
+   "lon": null,
+   "contract": "Intérim",
+   "duration": "",
+   "salary": "",
+   "hours": "Non renseigné",
+   "description": "Description du poste\nARTUS INTERIM BLOIS recherche, un MECANICIEN (H/F), pour son client spécialisé dans le secteur automobile :\nDans le cadre de cette mission, vous aurez pour tâches :\n- L'entretien...",
+   "published": "2026-12-06",
+   "phone": "",
+   "extra": {
+    "origin": "DIRECTEMPLOI"
+   },
+   "uid": "francetravail:9548020",
+   "distance_km": 0.0,
+   "fp": "1c6c7836c3a92f48",
+   "also_on": [
+    {
+     "source": "jobijoba",
+     "url": "https://www.jobijoba.com/fr/annonce/54/33aab591a0eadfa8dfdb9758240d3ae9"
+    }
+   ],
+   "first_seen": "2026-12-06"
+  },
+  {
+   "source": "francetravail",
+   "source_id": "217HKKL",
+   "title": "Régleur H/F",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/217HKKL",
+   "company": "ADEQUAT INTERIM",
+   "city": "Fossé",
+   "postal_code": "41",
+   "lat": null,
+   "lon": null,
+   "contract": "Intérim",
+   "duration": "",
+   "salary": "",
+   "hours": "Temps plein",
+   "description": "Notre agence Adéquat de Blois recrute de nouveau talent : Usineur - Opérateur régleur (F/H) situé à Fossé pour notre client fabricant français d'outillage hydraulique manuel, électroportatif et sur...",
+   "published": "2026-12-06",
+   "phone": "",
+   "extra": {
+    "origin": "France Travail"
+   },
+   "uid": "francetravail:217HKKL",
+   "distance_km": 6.6,
+   "fp": "20c4ed367f5bca22",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "source": "francetravail",
+   "source_id": "9523012",
+   "title": "Manutentionnaire H/F",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9523012",
+   "company": "Crit",
+   "city": "Blois",
+   "postal_code": "41",
+   "lat": null,
+   "lon": null,
+   "contract": "Intérim",
+   "duration": "",
+   "salary": "",
+   "hours": "Non renseigné",
+   "description": "POSTE : Manutentionnaire H/F\nDESCRIPTION : Dans le cadre du développement de son activité, nous recherchons pour notre client, spécialisé dans le secteur de la logistique, un manutentionnaire pour...",
+   "published": "2026-12-05",
+   "phone": "",
+   "extra": {
+    "origin": "HELLOWORK"
+   },
+   "uid": "francetravail:9523012",
+   "distance_km": 0.0,
+   "fp": "730313f81ffa28c9",
+   "also_on": [
+    {
+     "source": "crit",
+     "url": "https://www.crit-job.com/offres/cfbe68b7-807c-44cf-915b-b13464ac239e"
+    },
+    {
+     "source": "crit",
+     "url": "https://www.crit-job.com/offres/46797831-4b41-4036-ae61-835548ecfcb1"
+    },
+    {
+     "source": "hellowork",
+     "url": "https://www.hellowork.com/fr-fr/emplois/86211319.html"
+    },
+    {
+     "source": "meteojob",
+     "url": "https://www.meteojob.com/jobs/58496879"
+    }
+   ],
+   "first_seen": "2026-12-06"
+  },
+  {
+   "source": "francetravail",
+   "source_id": "217FCKD",
+   "title": "Opérateur de production industrie alimentaire (H/F)",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/217FCKD",
+   "company": "PARTNAIRE 41",
+   "city": "Blois",
+   "postal_code": "41",
+   "lat": null,
+   "lon": null,
+   "contract": "Intérim",
+   "duration": "",
+   "salary": "",
+   "hours": "Temps plein",
+   "description": "Notre agence Partnaire Blois recrute des Agents de Production H/F, pour notre client spécialisé dans la fabrication de recettes traditionnelles destinées à son réseaux de Boulangeries.\nAu coeur de...",
+   "published": "2026-12-03",
+   "phone": "",
+   "extra": {
+    "origin": "France Travail"
+   },
+   "uid": "francetravail:217FCKD",
+   "distance_km": 0.0,
+   "fp": "572854b344ff679e",
+   "also_on": [
+    {
+     "source": "hellowork",
+     "url": "https://www.hellowork.com/fr-fr/emplois/86194332.html"
+    }
+   ],
+   "first_seen": "2026-12-06"
+  },
+  {
+   "source": "francetravail",
+   "source_id": "9416326",
+   "title": "Conducteur / Conductrice de ligne de conditionnement (H/F)",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9416326",
+   "company": "Randstad",
+   "city": "Villebarou",
+   "postal_code": "41",
+   "lat": null,
+   "lon": null,
+   "contract": "Intérim",
+   "duration": "",
+   "salary": "",
+   "hours": "Non renseigné",
+   "description": "Nous recherchons pour le compte de notre client Conducteur de ligne de conditionnement (F/H).Sous la responsabilité de votre superviseur, vous assurez la conduite des postes de la ligne de production...",
+   "published": "2026-12-02",
+   "phone": "",
+   "extra": {
+    "origin": "HANDICAP_JOB"
+   },
+   "uid": "francetravail:9416326",
+   "distance_km": 4.3,
+   "fp": "e3d8fbd6ce5255c9",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "source": "synergie",
+   "source_id": "690-803",
+   "title": "Responsable logistique F/H",
+   "url": "https://www.synergie.fr/trouver-un-emploi/responsable-logistique-f-h-mer-41500/offre-690-803",
+   "company": "Agence Synergie Blois",
+   "city": "Mer",
+   "postal_code": "41500",
+   "lat": null,
+   "lon": null,
+   "contract": "Interim",
+   "duration": "Du 21/12/2026 au 11/01/2027",
+   "salary": "25-30 K€",
+   "hours": "- Horaires en 2x8 du lundi au vendredi",
+   "description": "Descriptif du poste\nSous la responsabilité du Responsable de Quai, vous assurez l'organisation et le bon déroulement des activités afin de garantir la qualité des flux logistiques :\n- Animer, encadrer et accompagner une équipe de manutentionnaires, caristes et chefs d'équipe.\n- Organiser et piloter les opérations de chargement, déchargement et tri des marchandises.\n- Répartir les moyens humains et matériels selon les besoins d'exploitation.\n- Contrôler la conformité des chargements et assurer le suivi des opérations.\n- Identifier et remonter les anomalies rencontrées sur le quai.\n- Veiller au respect des consignes de sécurité, des procédures internes et de la réglementation sociale.\n- Garantir le respect des délais, des priorités et des objectifs de production.\n- Participer à l'intégration et à l'accompagnement des nouveaux collaborateurs.\n- Maintenir un climat de travail positif et favoriser la cohésion d'équipe.\n- Assurer un rôle de relais entre les équipes opérationnelles et la hiérarchie.\nProfil recherché\nVous justifiez d'une expérience réussie dans le management d'équipe en logistique, transport ou environnement industriel.\nVous êtes reconnu(e) pour :\n- Votre leadership naturel et votre sens de l'organisation.\n- Votre réactivité face aux imprévus.\n- Votre capacité à fédérer et motiver une équipe.\n- Votre rigueur et votre sens des responsabilités.\n- Votre aisance relationnelle et votre communication.\n- Votre maîtrise des activités de quai et des procédures logistiques.\nConditions du poste :\n- Poste à pourvoir dès que possible.\n- Horaires en 2x8 du lundi au vendredi.\n- Tickets Restaurants\n- 35 heures hebdomadaires avec heures supplémentaires possibles.\n- Manutention de produits volumineux et encombrants.\n- Mission d'intérim avec perspective d'embauche en CDI.\nVous aimez le terrain, les défis quotidiens et le management opérationnel ?\nN'attendez plus et transmettez nous votre candidature dès aujourd'hui ! Une belle opportunité de rejoindre une structure dynamique où votre expertise logistique fera la différence.\nA propos de notre client\nNous recrutons pour notre client basé à MER un Chef de Quai F/H dans le cadre d'une mission d'intérim.",
+   "published": "2026-11-30",
+   "phone": "02 54 90 50 60",
+   "extra": {
+    "metier": "Responsable logistique",
+    "secteur": "Transports / Logistique",
+    "fin": "2027-01-11"
+   },
+   "uid": "synergie:690-803",
+   "distance_km": 18.4,
+   "fp": "07e38b859708b718",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "source": "meteojob",
+   "source_id": "58521999",
+   "title": "Régleur H/F",
+   "url": "https://www.meteojob.com/jobs/58521999",
+   "company": "ADEQUAT",
+   "city": "Fossé",
+   "postal_code": "41330",
+   "lat": 47.63349,
+   "lon": 1.28395,
+   "contract": "Intérim",
+   "duration": "",
+   "salary": "1 897,35 € - 2 250 € par mois",
+   "hours": "Temps Plein",
+   "description": "Notre agence Adéquat de Blois recrute de nouveau talent : Usineur - Opérateur régleur (F/H) situé à Fossé pour notre client fabricant français d'outillage hydraulique manuel, électroportatif et sur batterie Missions :\n - Effectuer les opérations d'usinage sur tout ou partie des produits (incluant dans l'idéal les corps hydrauliques et les pièces nécessitant une précision au centième) en respectant les impératifs quantitatifs/qualitatifs et les modes opératoires\n- Réaliser les auto-contrôles ainsi que les contrôles des produits finis des usineurs de niveau 1, tout en respectant les règles d'hygiène et de sécurité\n- Participer à la résolution des problématiques techniques rencontrées en lien avec les services supports si nécessaire et à la formation des nouveaux arrivants (usineurs niveau 1) \n Profil :\n Avoir des connaissances en mécanique générale. Savoir lire des plans, schémas, documents de production. Maîtriser les techniques d'usinage. Connaître l'utilisation et le réglage des machines (multiaxes). Avoir des connaissances en mathématiques (trigonométrie et calculs tels que vitesses de coupe, calcul d'avance). Être capable de visualiser les pièces dans l'espace (visualisation 3D). Maîtriser les états de surface, les tolérances dimensionnelles. Connaître les outils coupants (ARS, carbures, forets, ). Connaître les techniques de contrôle (tampons, projecteur de profils, loupe binoculaire, rugosimètre). Savoir utiliser le matériel électroportatif. Maîtriser le travail en « temps masqué ».\n- Etre rigoureux(se) dans l'application des modes opératoires et des consignes\n- Etre vigilant(e) et attentif(ve) à tout ce qui paraît anormal sur les installations de l'unité\n- Etre sensible à la qualité des produits entrants et sortants\n- Faire preuve d'esprit d'équipe - Avoir l'esprit d'analyse pour être capable de détecter les causes des anomalies\n- Etre force de proposition dans l'évolution des modes opératoires\n- Etre réactif(ve) et responsable pour rendre compte de l'état de fonctionnement des installations, en situation d'urgence\n- Formation CAP à BTS, avec une spécialisation adaptée aux besoins de l'emploi (Mécanique, Métallurgie ou Plasturgie) pour comprendre le fonctionnement du poste\n- Expérience réussie en production \n Rémunération :\n- 12,90 euros brut/heure + indemnité\n Horaire de travail :\nTravail en 5x8\n Rémunération et avantages : - Taux horaire fixe + 10% de fin de mission + 10% de congés payés - Primes collective et/ou individuelle + participation aux bénéfices + CET 5% - Acompte de paye à la semaine si besoin, - Possibilité d'intégration rapide, de formation et d'évolution, - Bénéficiez d'aides et de services dédiés (mutuelle, logement, garde enfant, déplacement). Pour toutes questions, vous pouvez nous joindre au *** Rejoignez le groupe Adéquat, l'acteur le plus dynamique du secteur de l'emploi depuis 3 ans ! Adéquat, Simplement pour vous !",
+   "published": "2026-12-06",
+   "phone": "",
+   "extra": {
+    "jobs": [
+     "Opérateur usineur (H/F)"
+    ]
+   },
+   "uid": "meteojob:58521999",
+   "distance_km": 6.6,
+   "fp": "128116195401fd22",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "source": "meteojob",
+   "source_id": "58521998",
+   "title": "équipier polyvalent H/F",
+   "url": "https://www.meteojob.com/jobs/58521998",
+   "company": "ADEQUAT",
+   "city": "Chambord",
+   "postal_code": "41250",
+   "lat": 47.6162,
+   "lon": 1.51667,
+   "contract": "Intérim",
+   "duration": "",
+   "salary": "1 897,35 € - 2 250 € par mois",
+   "hours": "Temps Plein",
+   "description": "A pourvoir du 14/12 au 03/01, avec travail le 25/12 et 01/01 - horaires en continu\nNotre agence Adéquat de Blois recrute de nouveau talent : Equipier polyvalent H/F pour son client expert dans la restauration possédant une brasserie situé à Chambord (41) Missions :\n - Assurer le nettoyage du matériel (vaisselle, couverts et le matériel utilisé en cuisine) selon les normes HACCP et les procédures établies\n- Assurer le nettoyage des locaux de cuisine et annexes (carrelages et sols, tables de travail, écoulements ) et assurer le débarrassage des poubelles et ordures\n- Préparer les sandwichs en suivant les fiches techniques établis par la cuisine\n- Vérifier la propreté de son poste de travail avant utilisation\n- Utiliser les machines à laver et autres matériels selon les procédures établies \n Profil :\n - S'adapter facilement au travail en équipe\n- Connaissance des normes HACCP\n- Discipline et grande capacité de travail\n- Être organise et autonome\n Rémunération :\n- Selon profil et expérience\n Horaires \n- Continus : 10h-18h30\n- Travail le week-end\n Rémunération et avantages : - Taux horaire fixe + 10% de fin de mission + 10% de congés payés - Primes collective et/ou individuelle + participation aux bénéfices + CET 5% - Acompte de paye à la semaine si besoin, - Possibilité d'intégration rapide, de formation et d'évolution, - Bénéficiez d'aides et de services dédiés (mutuelle, logement, garde enfant, déplacement). Pour toutes questions, vous pouvez nous joindre au ***\n Rejoignez le groupe Adéquat, l'acteur le plus dynamique du secteur de l'emploi depuis 3 ans !\n Adéquat, Simplement pour vous !",
+   "published": "2026-12-06",
+   "phone": "",
+   "extra": {
+    "jobs": [
+     "Employé polyvalent de restauration (H/F)"
+    ]
+   },
+   "uid": "meteojob:58521998",
+   "distance_km": 14.0,
+   "fp": "72371e26de223fbe",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "source": "jobijoba",
+   "source_id": "215f5d9c78037c67497829bdc879c23e",
+   "title": "Équipier polyvalent de restauration rapide H/F",
+   "url": "https://www.jobijoba.com/fr/annonce/54/215f5d9c78037c67497829bdc879c23e",
+   "company": "Ab Stratégies Equilibre Inc.",
+   "city": "Blois",
+   "postal_code": "",
+   "lat": null,
+   "lon": null,
+   "contract": "",
+   "duration": "",
+   "salary": "",
+   "hours": "",
+   "description": "Tes missions : Préparer les commandes dans le respect des normes d'hygiène Accueillir et servir les clients avec le sourire Participer au",
+   "published": "2026-12-05",
+   "phone": "",
+   "extra": {
+    "metier": "Equipier polyvalent de restauration rapide"
+   },
+   "uid": "jobijoba:215f5d9c78037c67497829bdc879c23e",
+   "distance_km": 0.0,
+   "fp": "8df3cb3cb1e432a6",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "source": "jobijoba",
+   "source_id": "bf4de75e565a239c285239ed5ebc2441",
+   "title": "agent de tri nuit (H/F)",
+   "url": "https://www.jobijoba.com/fr/annonce/54/bf4de75e565a239c285239ed5ebc2441",
+   "company": "",
+   "city": "Mer",
+   "postal_code": "",
+   "lat": null,
+   "lon": null,
+   "contract": "Intérim",
+   "duration": "",
+   "salary": "",
+   "hours": "",
+   "description": "Notre client, expert en logistique et transport, cherche un Agent de Tri à Mer () pour un contrat en intérim pour des horaires de nuit !",
+   "published": "2026-12-06",
+   "phone": "",
+   "extra": {
+    "metier": "Agent de tri"
+   },
+   "uid": "jobijoba:bf4de75e565a239c285239ed5ebc2441",
+   "distance_km": 18.4,
+   "fp": "8a950d386d91d7c2",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "source": "jobijoba",
+   "source_id": "f3dbf0d9785275d7ef2b6831692cf43e",
+   "title": "MÉCANICIEN PL H/F",
+   "url": "https://www.jobijoba.com/fr/annonce/54/f3dbf0d9785275d7ef2b6831692cf43e",
+   "company": "CRIT BLOIS",
+   "city": "Blois",
+   "postal_code": "",
+   "lat": null,
+   "lon": null,
+   "contract": "Intérim",
+   "duration": "",
+   "salary": "",
+   "hours": "",
+   "description": "partenaires, comptent sur nous pour trouver les talents dont ils ont besoin. Avec plus de 400 nouvelles offres d'emploi A propos du poste : Notre agence",
+   "published": "2026-12-04",
+   "phone": "",
+   "extra": {
+    "metier": "Mécanicien"
+   },
+   "uid": "jobijoba:f3dbf0d9785275d7ef2b6831692cf43e",
+   "distance_km": 0.0,
+   "fp": "ee07f71ada6739cb",
    "first_seen": "2026-12-06"
   },
   {
