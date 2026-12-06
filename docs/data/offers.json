@@ -1,6 +1,361 @@
 {
- "updated": "2026-12-05T19:43:06+00:00",
+ "updated": "2026-12-06T14:22:34+00:00",
  "offers": [
+  {
+   "source": "francetravail",
+   "source_id": "9541352",
+   "title": "Ingénieur Qualité Produit (H/F)",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9541352",
+   "company": "Michael Page",
+   "city": "Blois",
+   "postal_code": "41",
+   "lat": null,
+   "lon": null,
+   "contract": "CDD",
+   "duration": "",
+   "salary": "",
+   "hours": "Non renseigné",
+   "description": "Description du poste :\nEn qualité d'ingénieur(e) qualité, vos missions s'articulent autour des responsabilités suivantes Suivre les indicateurs qualité afin d'identifier les écarts et de prioriser...",
+   "published": "2026-12-06",
+   "phone": "",
+   "extra": {
+    "origin": "METEOJOB"
+   },
+   "uid": "francetravail:9541352",
+   "distance_km": 0.0,
+   "fp": "1abd33228ef2433c",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "source": "francetravail",
+   "source_id": "9542129",
+   "title": "Infirmier / Infirmière d'hospitalisation à domicile (H/F)",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9542129",
+   "company": "Appel Medical",
+   "city": "Cellettes",
+   "postal_code": "41",
+   "lat": null,
+   "lon": null,
+   "contract": "CDD",
+   "duration": "",
+   "salary": "",
+   "hours": "Non renseigné",
+   "description": "Notre client est une maison d'accueil située à CELLETTES qui offre des services variés et adaptés aux besoins de chaque personne.\nDe quelle façon se rendre sur le lieu de travail ?\n- En voiture, un...",
+   "published": "2026-12-06",
+   "phone": "",
+   "extra": {
+    "origin": "HANDICAP_JOB"
+   },
+   "uid": "francetravail:9542129",
+   "distance_km": 7.3,
+   "fp": "0fe537295cfeaabc",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "source": "francetravail",
+   "source_id": "9545967",
+   "title": "Professeur / Professeure de lycée professionnel en enseignement technique (H/F)",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9545967",
+   "company": "",
+   "city": "Mont-Près-Chambord",
+   "postal_code": "41",
+   "lat": null,
+   "lon": null,
+   "contract": "CDD",
+   "duration": "",
+   "salary": "",
+   "hours": "Non renseigné",
+   "description": "Expert du soutien scolaire en France, Anacours recrute un enseignant en MATHEMATIQUES pour donner des cours particuliers à domicile à MONT PRES CHAMBORD (41250) pour un élève en classe de...",
+   "published": "2026-12-06",
+   "phone": "",
+   "extra": {
+    "origin": "OUESTFRANCE"
+   },
+   "uid": "francetravail:9545967",
+   "distance_km": 9.4,
+   "fp": "c6d4cef4ef80623c",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "source": "adecco",
+   "source_id": "2136282901",
+   "title": "Plombier (h/f)",
+   "url": "https://www.adecco.com/fr-fr/offres-emploi/detail/2136282901",
+   "company": "Adecco",
+   "city": "Blois",
+   "postal_code": "41000",
+   "lat": 47.5813,
+   "lon": 1.3049,
+   "contract": "CDI",
+   "duration": "",
+   "salary": "",
+   "hours": "Temps plein · Jour",
+   "description": "Votre mission\nNotre Cabinet Adecco Recrutement recherche pour l’un de ses clients un Plombier-Électricien H/F en CDI, basé à Blois dans le Loir&Cher (41).\nVous recherchez un poste polyvalent, avec des interventions variées en électricité et plomberie et une organisation du travail sur 4 jours ? Cette opportunité peut vous intéresser.\nVos missions :\nRattaché(e) au Responsable de la Régie, vous intervenez dans les logements et les parties communes pour assurer l’entretien, le dépannage et la mise en conformité des installations.\nEn électricité, vous serez notamment amené(e) à :\n- Diagnostiquer les pannes et réaliser les dépannages\n- Réparer ou remplacer prises, interrupteurs, tableaux, éclairages, interphones…\n- Effectuer les remises en conformité des installations\n- Réaliser des petits travaux électriques lors de rénovations\nEn plomberie, vous assurez :\n- L’entretien et la réparation des équipements sanitaires\n- Le remplacement et l’installation de lavabos, toilettes, douches…\n- Les raccordements, la pose et la soudure de tuyaux\n- Les interventions en cas de fuite ou d’engorgement\nVous pourrez également participer à des travaux multi-techniques et à des opérations de maintenance préventive.\nLes déplacements sont limités au Loir-et-Cher, avec un départ et un retour des chantiers à Blois.\nLes conditions :\n- CDI\n- 37h/semaine sur 4 jours, du mardi au vendredi\n- Salaire : 2 000 à 2 300 € brut/mois selon profil et expérience\n- Rémunération sur 13 mois\n- Prime d’ancienneté et prime de vacances\n- Intéressement\n- Panier repas selon les conditions d’intervention\n- Mutuelle et avantages CSE\nVous souhaitez rejoindre un poste polyvalent avec une organisation sur 4 jours ? Postulez dès maintenant !\nVotre profil\nVotre profil :\nVous êtes titulaire d’une formation de type CAP/BEP/Bac Pro en électricité ou équivalent et disposez également de compétences en plomberie.\nLes habilitations électriques B1V – H0V minimum sont obligatoires ainsi que le permis B.\nAutonome, polyvalent(e) et réactif(ve), vous appréciez le travail en équipe et le contact avec les locataires.",
+   "published": "2026-12-05",
+   "phone": "",
+   "extra": {
+    "secteur": "Architecture - Immobilier ",
+    "postes": 1,
+    "debut_asap": true,
+    "postuler": "https://candidat.fr.adecco.com/apply?OF=2136282901",
+    "debut": "2026-12-06"
+   },
+   "uid": "adecco:2136282901",
+   "distance_km": 2.4,
+   "fp": "0bfa9b99a87d76b1",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "source": "hellowork",
+   "source_id": "85200391",
+   "title": "Magasinier-Cariste Cross Dock H/F",
+   "url": "https://www.hellowork.com/fr-fr/emplois/85200391.html",
+   "company": "Opt-Intérim",
+   "city": "Mer",
+   "postal_code": "41",
+   "lat": null,
+   "lon": null,
+   "contract": "Intérim",
+   "duration": "1 mois",
+   "salary": "12,31 - 12,40 € / heure",
+   "hours": "",
+   "description": "",
+   "published": "2026-12-06",
+   "phone": "",
+   "extra": {},
+   "uid": "hellowork:85200391",
+   "distance_km": 18.4,
+   "fp": "28889a42df2ad95a",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "source": "hellowork",
+   "source_id": "85201783",
+   "title": "Magasinier-Cariste Reverse H/F",
+   "url": "https://www.hellowork.com/fr-fr/emplois/85201783.html",
+   "company": "Opt-Intérim",
+   "city": "Mer",
+   "postal_code": "41",
+   "lat": null,
+   "lon": null,
+   "contract": "Intérim",
+   "duration": "1 mois",
+   "salary": "12,31 - 12,40 € / heure",
+   "hours": "",
+   "description": "",
+   "published": "2026-12-06",
+   "phone": "",
+   "extra": {},
+   "uid": "hellowork:85201783",
+   "distance_km": 18.4,
+   "fp": "1aa20be114d6ddf3",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "source": "meteojob",
+   "source_id": "56844053",
+   "title": "Ouvrier paysagiste H/F",
+   "url": "https://www.meteojob.com/jobs/56844053",
+   "company": "ADEQUAT",
+   "city": "Blois",
+   "postal_code": "41000",
+   "lat": 47.59432,
+   "lon": 1.32912,
+   "contract": "Intérim",
+   "duration": "",
+   "salary": "1 897,35 € - 2 250 € par mois",
+   "hours": "Temps Plein",
+   "description": "Poste à pourvoir pour la saison - entreprise familiale \nNotre agence Adéquat de Blois recrute des nouveaux talents : un ouvrier paysagiste H/F pour son client expert dans le service d'aménagement paysager à une dizaine de Km au sud de Blois (41) \n Missions :\n- Entretien des jardins/pelouse/massif\n- Taille/ Elagage des arbustes\n- Préparation des sols\n- Conseiller la clientèle \n Profil :\n- Aimer le travail en extérieur\n- Avoir un bon contact avec la clientèle\n Rémunération :\nSelon profil et expérience\n Rémunération et avantages :\n - Taux horaire fixe + 10% de fin de mission + 10% de congés payés - Primes collective et/ou individuelle + participation aux bénéfices + CET 5% - Acompte de paye à la semaine si besoin, - Possibilité d'intégration rapide, de formation et d'évolution, - Bénéficiez d'aides et de services dédiés (mutuelle, logement, garde enfant, déplacement). Pour toutes questions, vous pouvez nous joindre au *** Rejoignez le groupe Adéquat, l'acteur le plus dynamique du secteur de l'emploi depuis 3 ans ! Adéquat, Simplement pour vous !",
+   "published": "2026-12-06",
+   "phone": "",
+   "extra": {
+    "jobs": [
+     "Ouvrier paysagiste (H/F)"
+    ]
+   },
+   "uid": "meteojob:56844053",
+   "distance_km": 1.0,
+   "fp": "74776363f254a280",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "source": "jobijoba",
+   "source_id": "f5b7e17607dee46a5075304a1003dd22",
+   "title": "Agent De Production (H/F) - €12,3 Par Heure",
+   "url": "https://www.jobijoba.com/fr/annonce/54/f5b7e17607dee46a5075304a1003dd22",
+   "company": "Adecco",
+   "city": "Blois",
+   "postal_code": "",
+   "lat": null,
+   "lon": null,
+   "contract": "",
+   "duration": "",
+   "salary": "",
+   "hours": "",
+   "description": "Effectuer des opérations de montage/assemblage, réaliser des autocontrôles, préparer et entretenir le poste de travail et l'outillage, et veiller à la disponibilité des consommables.",
+   "published": "2026-12-06",
+   "phone": "",
+   "extra": {
+    "metier": "Agent de production",
+    "first_published": "2026-12-06"
+   },
+   "uid": "jobijoba:f5b7e17607dee46a5075304a1003dd22",
+   "distance_km": 0.0,
+   "fp": "196cdcab68ff9ea5",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "source": "jobijoba",
+   "source_id": "d86382a96d22bc816a156245716657b2",
+   "title": "Agent De Production (H/F) - €12,8 Par Heure",
+   "url": "https://www.jobijoba.com/fr/annonce/54/d86382a96d22bc816a156245716657b2",
+   "company": "Adecco",
+   "city": "Mer",
+   "postal_code": "",
+   "lat": null,
+   "lon": null,
+   "contract": "",
+   "duration": "",
+   "salary": "",
+   "hours": "",
+   "description": "Pour l’un de ses clients, une entreprise spécialisée dans la fabrication de peintures, vernis, encres et mastics, basée à Mer, un(eAGENT DE PRODUCTION",
+   "published": "2026-12-06",
+   "phone": "",
+   "extra": {
+    "metier": "Agent de production"
+   },
+   "uid": "jobijoba:d86382a96d22bc816a156245716657b2",
+   "distance_km": 18.4,
+   "fp": "e3ef3d714001a662",
+   "also_on": [
+    {
+     "source": "jobijoba",
+     "url": "https://www.jobijoba.com/fr/annonce/54/f06655e7c71281c502344865307aa90c"
+    }
+   ],
+   "first_seen": "2026-12-06"
+  },
+  {
+   "source": "jobijoba",
+   "source_id": "6223f4e7cdacaa833cbb32081c0386fc",
+   "title": "Télépilote de drones",
+   "url": "https://www.jobijoba.com/fr/annonce/54/6223f4e7cdacaa833cbb32081c0386fc",
+   "company": "Armée De Terre",
+   "city": "Blois",
+   "postal_code": "",
+   "lat": null,
+   "lon": null,
+   "contract": "Intérim",
+   "duration": "",
+   "salary": "",
+   "hours": "",
+   "description": "En régiment, vous participez à l’encadrement, l’instruction et l’entraînement d’une section. Vous partez régulièrement en opérations extérieures. 9 semaines",
+   "published": "2026-12-06",
+   "phone": "",
+   "extra": {},
+   "uid": "jobijoba:6223f4e7cdacaa833cbb32081c0386fc",
+   "distance_km": 0.0,
+   "fp": "f553db8a686e54a1",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "source": "jobijoba",
+   "source_id": "c09731aab3d6550dc920be0e62158386",
+   "title": "Mécanicien véhicule",
+   "url": "https://www.jobijoba.com/fr/annonce/54/c09731aab3d6550dc920be0e62158386",
+   "company": "Armée De Terre",
+   "city": "Blois",
+   "postal_code": "",
+   "lat": null,
+   "lon": null,
+   "contract": "Intérim",
+   "duration": "",
+   "salary": "",
+   "hours": "",
+   "description": "consiste à exécuter les opérations de manipulation et de réparation des matériels de mobilité terrestre (véhicules légers, poids lourds, engins du génie,",
+   "published": "2026-12-06",
+   "phone": "",
+   "extra": {
+    "metier": "Mécanicien"
+   },
+   "uid": "jobijoba:c09731aab3d6550dc920be0e62158386",
+   "distance_km": 0.0,
+   "fp": "b25efeaac47266ef",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "source": "jobijoba",
+   "source_id": "e44330d4d89400b21feb81634824be6c",
+   "title": "Mécanicien armement de petit calibre",
+   "url": "https://www.jobijoba.com/fr/annonce/54/e44330d4d89400b21feb81634824be6c",
+   "company": "Armée De Terre",
+   "city": "Blois",
+   "postal_code": "",
+   "lat": null,
+   "lon": null,
+   "contract": "Intérim",
+   "duration": "",
+   "salary": "",
+   "hours": "",
+   "description": "extérieures. 9 semaines de permission, -75% toute l'année avec la SNCF, Logement, repas Militaire du rang La rémunération en opération extérieure peut",
+   "published": "2026-12-06",
+   "phone": "",
+   "extra": {
+    "metier": "Mécanicien"
+   },
+   "uid": "jobijoba:e44330d4d89400b21feb81634824be6c",
+   "distance_km": 0.0,
+   "fp": "8233df4c180366fe",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "source": "jobijoba",
+   "source_id": "77e167f0bfebb62ad763820bbff540b3",
+   "title": "Chef de groupe approvisionneur",
+   "url": "https://www.jobijoba.com/fr/annonce/54/77e167f0bfebb62ad763820bbff540b3",
+   "company": "Armée De Terre",
+   "city": "Blois",
+   "postal_code": "",
+   "lat": null,
+   "lon": null,
+   "contract": "Intérim",
+   "duration": "",
+   "salary": "",
+   "hours": "",
+   "description": "prévisionnel, tableau de bord, base de données fournisseurs, veille technique, etc.). Vous encadrez et participez à l’instruction du personnel placé sous vos",
+   "published": "2026-12-05",
+   "phone": "",
+   "extra": {
+    "metier": "Approvisionneur"
+   },
+   "uid": "jobijoba:77e167f0bfebb62ad763820bbff540b3",
+   "distance_km": 0.0,
+   "fp": "55b173c873f7962e",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "source": "jobijoba",
+   "source_id": "26231be6ad8877fdcd27310934e2d51d",
+   "title": "Chef de groupe d'infanterie",
+   "url": "https://www.jobijoba.com/fr/annonce/54/26231be6ad8877fdcd27310934e2d51d",
+   "company": "Armée De Terre",
+   "city": "Blois",
+   "postal_code": "",
+   "lat": null,
+   "lon": null,
+   "contract": "Intérim",
+   "duration": "",
+   "salary": "",
+   "hours": "",
+   "description": "repas Sous-officier La rémunération en opération extérieure peut être multipliée jusqu'à 2,5. Vos qualités : capacité à l'adaptation, goût pour",
+   "published": "2026-12-05",
+   "phone": "",
+   "extra": {},
+   "uid": "jobijoba:26231be6ad8877fdcd27310934e2d51d",
+   "distance_km": 0.0,
+   "fp": "51c9e7a31b58bf98",
+   "first_seen": "2026-12-06"
+  },
   {
    "source": "francetravail",
    "source_id": "9507401",
@@ -26434,1790 +26789,6 @@
     "salary_tr": "Saatlik 14 €",
     "duration_tr": "Geçici iş",
     "apply_message_fr": "Bonjour, je suis intéressée par votre offre. J'ai plusieurs années d'expérience en intérim dans l'industrie. Je suis disponible rapidement. Merci pour votre réponse."
-   }
-  },
-  {
-   "source": "francetravail",
-   "source_id": "9053122",
-   "title": "Manutentionnaire H/F",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9053122",
-   "company": "Crit",
-   "city": "Blois",
-   "postal_code": "41",
-   "lat": null,
-   "lon": null,
-   "contract": "Intérim",
-   "duration": "",
-   "salary": "",
-   "hours": "Non renseigné",
-   "description": "POSTE : Manutentionnaire H/F\nDESCRIPTION : Dans le cadre du développement de son activité, nous recherchons pour notre client, spécialisé dans le secteur de la logistique, un manutentionnaire pour...",
-   "published": "2026-11-21",
-   "phone": "",
-   "extra": {
-    "origin": "HELLOWORK"
-   },
-   "uid": "francetravail:9053122",
-   "distance_km": 0.0,
-   "fp": "730313f81ffa28c9",
-   "also_on": [
-    {
-     "source": "crit",
-     "url": "https://www.crit-job.com/offres/cfbe68b7-807c-44cf-915b-b13464ac239e"
-    },
-    {
-     "source": "crit",
-     "url": "https://www.crit-job.com/offres/46797831-4b41-4036-ae61-835548ecfcb1"
-    },
-    {
-     "source": "hellowork",
-     "url": "https://www.hellowork.com/fr-fr/emplois/85754554.html"
-    },
-    {
-     "source": "meteojob",
-     "url": "https://www.meteojob.com/jobs/58210459"
-    }
-   ],
-   "first_seen": "2026-11-21",
-   "ai": {
-    "uid": "francetravail:9053122",
-    "suitable": true,
-    "score": 88,
-    "reason_fr": "Poste de manutention en logistique sans diplôme, proche de son expérience en chargement de colis et préparation de commandes.",
-    "category": "depo",
-    "french_level": "az",
-    "title_tr": "Taşıma ve yükleme işçisi",
-    "summary_tr": "Lojistik deposunda koli taşıma işi. Blois'da, Crit ajansı ile.",
-    "tasks_tr": [
-     "Koli taşımak",
-     "Yükleme ve boşaltma",
-     "Sipariş hazırlamak"
-    ],
-    "schedule_tr": "",
-    "salary_tr": "",
-    "duration_tr": "Geçici iş (intérim)",
-    "apply_message_fr": "Bonjour, je suis intéressée par le poste de manutentionnaire à Blois. J'ai plusieurs années d'expérience en intérim en manutention, chargement de colis et préparation de commandes. Je suis rapide, endurante et j'accepte tous les horaires. Je suis disponible rapidement."
-   }
-  },
-  {
-   "source": "crit",
-   "source_id": "be48ad47-f3a5-41c3-876d-9485d832fc2f",
-   "title": "Chargement Colis (H/F)",
-   "url": "https://www.crit-job.com/offres/be48ad47-f3a5-41c3-876d-9485d832fc2f",
-   "company": "Crit",
-   "city": "Mer",
-   "postal_code": "41500",
-   "lat": 47.713,
-   "lon": 1.504,
-   "contract": "Intérim",
-   "duration": "3 mois",
-   "salary": "22000 € / an",
-   "hours": "- Taux horaire fixe + 10% fin de mission + 10% congés payés.",
-   "description": "Dans le cadre du développement de son activité, nous recherchons pour notre client, spécialisé dans la logistique et le transport, un agent de tri à Mer - 41500 en intérim. \n- Chargement et déchargement des marchandises\n- Respect des normes de sécurité et d'hygiène\n- Utilisation d'outils de manutention\n- Contrôle de la conformité des produits\n- Contrat en intérim\nVous disposerez aussi des avantages CRIT : \n- Taux horaire fixe + 10% fin de mission + 10% congés payés.\n- Compte Epargne Temps (CET) déblocable à tout moment.\n- Acompte de paie hebdomadaire si besoin.\n- Aides diverses (via FASTT) : mutuelle, logement, garde d'enfants, etc.\n- Application My Crit pour un suivi facile.\n- Comité Social et Économique (CSE) : cartes cadeaux, remboursement chèques vacances, etc.",
-   "published": "2026-11-20",
-   "phone": "",
-   "extra": {
-    "debut": "Dès que possible",
-    "secteur": "Transport de marchandises, entreposage, stockage",
-    "fonction": "Logistique, Approvisionnement & Transport",
-    "avantages": "ifm,cp, cet"
-   },
-   "uid": "crit:be48ad47-f3a5-41c3-876d-9485d832fc2f",
-   "distance_km": 18.9,
-   "fp": "bca1fe424fc92cf0",
-   "also_on": [
-    {
-     "source": "meteojob",
-     "url": "https://www.meteojob.com/jobs/58222493"
-    }
-   ],
-   "first_seen": "2026-11-21",
-   "ai": {
-    "uid": "crit:be48ad47-f3a5-41c3-876d-9485d832fc2f",
-    "suitable": true,
-    "score": 88,
-    "reason_fr": "Chargement et tri de colis sans qualification, très proche de son expérience en manutention.",
-    "category": "depo",
-    "french_level": "az",
-    "title_tr": "Koli yükleme ve ayıklama",
-    "summary_tr": "Kolileri yükleyip boşaltmak. İş Mer'de bir lojistik firmasında.",
-    "tasks_tr": [
-     "Koli yüklemek ve boşaltmak",
-     "Ürünleri kontrol etmek",
-     "Güvenlik kurallarına uymak"
-    ],
-    "schedule_tr": "",
-    "salary_tr": "Yılda yaklaşık 22000 € + %10 bitiş primi + %10 izin",
-    "duration_tr": "3 ay, hemen başlıyor",
-    "apply_message_fr": "Bonjour, je suis intéressée par votre offre de chargement de colis à Mer. J'ai plusieurs années d'expérience en intérim en manutention, chargement de colis et tri. Je suis rapide, endurante et j'accepte tous les horaires. J'ai le permis et une voiture, je suis disponible tout de suite."
-   }
-  },
-  {
-   "source": "francetravail",
-   "source_id": "216PVPP",
-   "title": "Opérateur de production industrie alimentaire (H/F)",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/216PVPP",
-   "company": "PARTNAIRE 41",
-   "city": "Blois",
-   "postal_code": "41",
-   "lat": null,
-   "lon": null,
-   "contract": "Intérim",
-   "duration": "",
-   "salary": "",
-   "hours": "Temps plein",
-   "description": "Notre agence Partnaire Blois recrute des Agents de Production H/F, pour notre client spécialisé dans la fabrication de recettes traditionnelles destinées à son réseaux de Boulangeries.\nAu coeur de...",
-   "published": "2026-11-19",
-   "phone": "",
-   "extra": {
-    "origin": "France Travail"
-   },
-   "uid": "francetravail:216PVPP",
-   "distance_km": 0.0,
-   "fp": "572854b344ff679e",
-   "also_on": [
-    {
-     "source": "hellowork",
-     "url": "https://www.hellowork.com/fr-fr/emplois/85693119.html"
-    }
-   ],
-   "first_seen": "2026-11-21",
-   "ai": {
-    "uid": "francetravail:216PVPP",
-    "suitable": true,
-    "score": 88,
-    "reason_fr": "Poste d'agent de production en agroalimentaire sans qualification, à Blois, proche de son expérience en usine.",
-    "category": "uretim",
-    "french_level": "az",
-    "title_tr": "Gıda üretim işçisi",
-    "summary_tr": "Fırınlar için geleneksel ürün yapan bir fabrikada çalışmak. Yer Blois.",
-    "tasks_tr": [
-     "Üretim hattında çalışmak",
-     "Ürünleri paketlemek",
-     "Temizlik ve düzen"
-    ],
-    "schedule_tr": "Tam gün",
-    "salary_tr": "",
-    "duration_tr": "Geçici iş (intérim)",
-    "apply_message_fr": "Bonjour, je suis intéressée par votre offre d'opératrice de production en industrie alimentaire à Blois. J'ai plusieurs années d'expérience en intérim en production, conditionnement et emballage. Je suis rapide, sérieuse et disponible pour tous les horaires. Je vous remercie pour votre réponse."
-   }
-  },
-  {
-   "source": "francetravail",
-   "source_id": "216RWTP",
-   "title": "Agent de Fabrication (h/f) (H/F)",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/216RWTP",
-   "company": "ADECCO",
-   "city": "Valloire-Sur-Cisse",
-   "postal_code": "41",
-   "lat": null,
-   "lon": null,
-   "contract": "Intérim",
-   "duration": "",
-   "salary": "",
-   "hours": "Temps plein",
-   "description": "Adecco recrute pour son client, acteur industriel spécialisé dans la fabrication de préparations pharmaceutiques, un(e) Agent de fabrication (H/F) pour une mission en intérim longue durée en équipe à...",
-   "published": "2026-11-21",
-   "phone": "",
-   "extra": {
-    "origin": "France Travail"
-   },
-   "uid": "francetravail:216RWTP",
-   "distance_km": 11.2,
-   "fp": "ba64a8814d95ad8e",
-   "first_seen": "2026-11-21",
-   "ai": {
-    "uid": "francetravail:216RWTP",
-    "suitable": true,
-    "score": 85,
-    "reason_fr": "Poste d'exécution en industrie pharmaceutique, proche de son expérience en conditionnement pharmaceutique, en intérim longue durée.",
-    "category": "uretim",
-    "french_level": "orta",
-    "title_tr": "Üretim elemanı",
-    "summary_tr": "Valloire-Sur-Cisse'te ilaç fabrikasında üretim işi. Uzun süreli geçici iş, ekip halinde.",
-    "tasks_tr": [
-     "Ürün hazırlamak",
-     "Kurallara uymak",
-     "Makineye yardım"
-    ],
-    "schedule_tr": "Tam gün, vardiya",
-    "salary_tr": "",
-    "duration_tr": "Uzun süreli geçici iş",
-    "apply_message_fr": "Bonjour, je suis intéressée par le poste d'agent de fabrication en intérim. J'ai plusieurs années d'expérience en conditionnement dans l'industrie pharmaceutique et cosmétique. Je respecte bien les règles d'hygiène et je travaille vite. Je suis disponible pour travailler en équipe et j'ai une voiture."
-   }
-  },
-  {
-   "source": "francetravail",
-   "source_id": "9064325",
-   "title": "AGENT DE FABRICATION H/F",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9064325",
-   "company": "",
-   "city": "Blois",
-   "postal_code": "41",
-   "lat": null,
-   "lon": null,
-   "contract": "Intérim",
-   "duration": "",
-   "salary": "",
-   "hours": "Non renseigné",
-   "description": "Vous souhaitez intégrer un secteur exigeant où la qualité, la rigueur et le respect des procédures sont essentiels ? Rejoignez une entreprise spécialisée dans l'industrie pharmaceutique en tant...",
-   "published": "2026-11-21",
-   "phone": "",
-   "extra": {
-    "origin": "DIRECTEMPLOI"
-   },
-   "uid": "francetravail:9064325",
-   "distance_km": 0.0,
-   "fp": "135c3db5dd4359c7",
-   "first_seen": "2026-11-21",
-   "ai": {
-    "uid": "francetravail:9064325",
-    "suitable": true,
-    "score": 82,
-    "reason_fr": "Agent de fabrication en industrie pharmaceutique à Blois, proche de son expérience en conditionnement pharmaceutique.",
-    "category": "uretim",
-    "french_level": "orta",
-    "title_tr": "Üretim elemanı",
-    "summary_tr": "Blois'ta ilaç fabrikasında üretim işi. Kalite ve kurallar önemli.",
-    "tasks_tr": [
-     "Üretim yapmak",
-     "Kurallara uymak",
-     "Kalite kontrol"
-    ],
-    "schedule_tr": "",
-    "salary_tr": "",
-    "duration_tr": "",
-    "apply_message_fr": "Bonjour, je souhaite postuler au poste d'agent de fabrication dans l'industrie pharmaceutique. J'ai plusieurs années d'expérience en conditionnement dans le pharmaceutique et la cosmétique. Je suis rigoureuse et je respecte les procédures. J'accepte tous les horaires et j'ai une voiture."
-   }
-  },
-  {
-   "source": "jobijoba",
-   "source_id": "c3096d41e8bcebc72ba6f1fc650bc14f",
-   "title": "Agent de quai F/H",
-   "url": "https://www.jobijoba.com/fr/annonce/54/c3096d41e8bcebc72ba6f1fc650bc14f",
-   "company": "ADEQUAT BEAUGENCY",
-   "city": "Mer",
-   "postal_code": "",
-   "lat": null,
-   "lon": null,
-   "contract": "",
-   "duration": "",
-   "salary": "De 1 867,02 € à 2 250 € par mois",
-   "hours": "",
-   "description": "profils en tant qu'Agent de quai (F/H) Missions : - Assurer la réception, le stockage et l'expédition des marchandises, produits ou matières",
-   "published": "2026-11-14",
-   "phone": "",
-   "extra": {
-    "metier": "Agent de quai"
-   },
-   "uid": "jobijoba:c3096d41e8bcebc72ba6f1fc650bc14f",
-   "distance_km": 18.4,
-   "fp": "72af188470868a3f",
-   "first_seen": "2026-11-21",
-   "ai": {
-    "uid": "jobijoba:c3096d41e8bcebc72ba6f1fc650bc14f",
-    "suitable": true,
-    "score": 75,
-    "reason_fr": "Poste d'agent de quai sans qualification proche de son expérience en manutention et préparation de colis.",
-    "category": "depo",
-    "french_level": "az",
-    "title_tr": "Rampa elemanı",
-    "summary_tr": "Mer'de bir depoda mal almak ve göndermek. Blois'a 18 km.",
-    "tasks_tr": [
-     "Mal teslim almak",
-     "Malları yerleştirmek",
-     "Gönderim hazırlamak"
-    ],
-    "schedule_tr": "",
-    "salary_tr": "Ayda 1 867 - 2 250 €",
-    "duration_tr": "",
-    "apply_message_fr": "Bonjour, je suis intéressée par le poste d'agent de quai à Mer. J'ai plusieurs années d'expérience en intérim en manutention, chargement de colis et préparation de commandes. Je suis rapide, sérieuse et j'accepte tous les horaires. J'ai le permis B et une voiture. Merci pour votre réponse."
-   }
-  },
-  {
-   "source": "francetravail",
-   "source_id": "216RYVS",
-   "title": "Employé de Restauration (h/f) (H/F)",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/216RYVS",
-   "company": "ADECCO",
-   "city": "Blois",
-   "postal_code": "41",
-   "lat": null,
-   "lon": null,
-   "contract": "Intérim",
-   "duration": "",
-   "salary": "",
-   "hours": "Temps partiel",
-   "description": "Adecco recherche un Plongeur (h/f) sur Blois pour une cuisine centrale :\nVos missions :\n - Assurer la plonge batterie et vaisselle\n - Nettoyer et entretenir la zone de plonge, les plans de travail...",
-   "published": "2026-11-21",
-   "phone": "",
-   "extra": {
-    "origin": "France Travail"
-   },
-   "uid": "francetravail:216RYVS",
-   "distance_km": 0.0,
-   "fp": "c4f5235c31996a47",
-   "also_on": [
-    {
-     "source": "jobijoba",
-     "url": "https://www.jobijoba.com/fr/annonce/54/94931dab8e3247e1bca341283f92da48"
-    }
-   ],
-   "first_seen": "2026-11-21",
-   "ai": {
-    "uid": "francetravail:216RYVS",
-    "suitable": true,
-    "score": 60,
-    "reason_fr": "Poste de plonge en cuisine centrale sans qualification, peu de français nécessaire, mais temps partiel.",
-    "category": "temizlik",
-    "french_level": "az",
-    "title_tr": "Bulaşıkçı",
-    "summary_tr": "Blois'ta büyük mutfakta bulaşık işi. Temizlik de yapılır.",
-    "tasks_tr": [
-     "Bulaşık yıkamak",
-     "Tezgah temizlemek"
-    ],
-    "schedule_tr": "Yarım gün",
-    "salary_tr": "",
-    "duration_tr": "",
-    "apply_message_fr": "Bonjour, je suis intéressée par le poste de plongeuse en cuisine centrale. J'ai plusieurs années d'expérience en blanchisserie industrielle et en production, où il faut travailler vite et proprement. Je suis endurante et sérieuse. Je suis disponible rapidement et j'ai une voiture."
-   }
-  },
-  {
-   "source": "francetravail",
-   "source_id": "9036490",
-   "title": "Conducteur / Conductrice de ligne de conditionnement (H/F)",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9036490",
-   "company": "Randstad",
-   "city": "Villebarou",
-   "postal_code": "41",
-   "lat": null,
-   "lon": null,
-   "contract": "Intérim",
-   "duration": "",
-   "salary": "",
-   "hours": "Non renseigné",
-   "description": "Description du poste :\nSous la responsabilité de votre superviseur, vous assurez la conduite des postes de la ligne de production dans le respect des règles de sécurité, d'hygiène. Vous êtes le...",
-   "published": "2026-11-21",
-   "phone": "",
-   "extra": {
-    "origin": "METEOJOB"
-   },
-   "uid": "francetravail:9036490",
-   "distance_km": 4.3,
-   "fp": "e3d8fbd6ce5255c9",
-   "first_seen": "2026-11-21",
-   "ai": {
-    "uid": "francetravail:9036490",
-    "suitable": true,
-    "score": 55,
-    "reason_fr": "Ligne de conditionnement proche de son expérience, mais la conduite de ligne peut demander plus de responsabilités techniques.",
-    "category": "paketleme",
-    "french_level": "orta",
-    "title_tr": "Paketleme hattı operatörü",
-    "summary_tr": "Üretim hattında paketleme makinelerini çalıştırmak. Villebarou'da, Randstad ajansı ile.",
-    "tasks_tr": [
-     "Hattı çalıştırmak",
-     "Ürün kontrolü",
-     "Hijyen kurallarına uymak"
-    ],
-    "schedule_tr": "",
-    "salary_tr": "",
-    "duration_tr": "Geçici iş (intérim)",
-    "apply_message_fr": "Bonjour, je suis intéressée par ce poste sur une ligne de conditionnement. J'ai plusieurs années d'expérience en conditionnement et étiquetage dans la cosmétique et la pharmacie. Je respecte les règles d'hygiène et de sécurité et j'accepte tous les horaires. Je suis disponible rapidement."
-   }
-  },
-  {
-   "source": "francetravail",
-   "source_id": "9068368",
-   "title": "Aide ménager(e) à Blois (H/F)",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9068368",
-   "company": "",
-   "city": "Blois",
-   "postal_code": "41",
-   "lat": null,
-   "lon": null,
-   "contract": "CDD",
-   "duration": "",
-   "salary": "",
-   "hours": "Non renseigné",
-   "description": "Le poste de Aide ménager(e) à Blois (H/F)\nVous avez envie d'être utile aux autres et souhaitez mettre à profit votre sens du service ?\nINSTAN AAD est une société de services à la personne qui...",
-   "published": "2026-11-21",
-   "phone": "",
-   "extra": {
-    "origin": "DIRECTEMPLOI"
-   },
-   "uid": "francetravail:9068368",
-   "distance_km": 0.0,
-   "fp": "02fe69959172a054",
-   "first_seen": "2026-11-21",
-   "ai": {
-    "uid": "francetravail:9068368",
-    "suitable": false,
-    "score": 25,
-    "reason_fr": "Aide ménagère à domicile chez des particuliers, avec beaucoup de relationnel.",
-    "category": "temizlik",
-    "french_level": "orta",
-    "title_tr": "Ev temizlik yardımcısı",
-    "summary_tr": "Evlerde temizlik ve yardım. Blois'da INSTAN AAD şirketi ile.",
-    "tasks_tr": [
-     "Ev temizliği",
-     "Ütü",
-     "Yaşlılara yardım"
-    ],
-    "schedule_tr": "",
-    "salary_tr": "",
-    "duration_tr": "Belirli süreli (CDD)",
-    "apply_message_fr": "Bonjour, je suis intéressée par ce poste d'aide ménagère. J'ai de l'expérience en blanchisserie et en nettoyage. Je suis sérieuse et j'ai le permis B avec une voiture. Je suis disponible rapidement."
-   }
-  },
-  {
-   "source": "francetravail",
-   "source_id": "9055649",
-   "title": "Opérateur en usinage-aéronautique(h/f) (H/F)",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9055649",
-   "company": "",
-   "city": "Blois",
-   "postal_code": "41",
-   "lat": null,
-   "lon": null,
-   "contract": "Intérim",
-   "duration": "",
-   "salary": "",
-   "hours": "Non renseigné",
-   "description": "PHINIA DELPHI France - Blois (41) Vous souhaitez évoluer dans un environnement industriel de haute précision, dédié aux prototypes, aux petites séries et aux activités innovantes de demain ?PHINIA...",
-   "published": "2026-11-21",
-   "phone": "",
-   "extra": {
-    "origin": "AEROCONTACT"
-   },
-   "uid": "francetravail:9055649",
-   "distance_km": 0.0,
-   "fp": "e5f4e532032b439c",
-   "also_on": [
-    {
-     "source": "jobijoba",
-     "url": "https://www.jobijoba.com/fr/annonce/54/cd0e1aeebfc6989bb005693494bf9a1d"
-    }
-   ],
-   "first_seen": "2026-11-21",
-   "ai": {
-    "uid": "francetravail:9055649",
-    "suitable": false,
-    "score": 20,
-    "reason_fr": "L'usinage aéronautique de haute précision demande une qualification technique en mécanique.",
-    "category": "uretim",
-    "french_level": "orta",
-    "title_tr": "Uçak parçası işleme operatörü",
-    "summary_tr": "Hassas parça işleme işi. Blois'da PHINIA DELPHI fabrikasında.",
-    "tasks_tr": [
-     "Makinede parça işlemek",
-     "Parça ölçmek"
-    ],
-    "schedule_tr": "",
-    "salary_tr": "",
-    "duration_tr": "Geçici iş (intérim)",
-    "apply_message_fr": "Bonjour, je suis intéressée par ce poste d'opératrice en usinage. J'ai plusieurs années d'expérience en usine, en conditionnement et en production. Je suis rapide, sérieuse et j'accepte tous les horaires. Je suis disponible pour un entretien."
-   }
-  },
-  {
-   "source": "francetravail",
-   "source_id": "9064674",
-   "title": "Maquetteur (H/F)",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9064674",
-   "company": "",
-   "city": "Fossé",
-   "postal_code": "41",
-   "lat": null,
-   "lon": null,
-   "contract": "Intérim",
-   "duration": "",
-   "salary": "",
-   "hours": "Non renseigné",
-   "description": "L'agence Actual Blois recherche, pour l'un de ses clients, un Maquetteur (H/F) afin de renforcer ses équipes.\nVos missions : Vous interviendrez sur des opérations de maquettage nécessitant précision,...",
-   "published": "2026-11-21",
-   "phone": "",
-   "extra": {
-    "origin": "DIRECTEMPLOI"
-   },
-   "uid": "francetravail:9064674",
-   "distance_km": 6.6,
-   "fp": "7869111fb25b40cd",
-   "first_seen": "2026-11-21",
-   "ai": {
-    "uid": "francetravail:9064674",
-    "suitable": false,
-    "score": 15,
-    "reason_fr": "Le maquettage est un métier technique qui demande en général une formation spécifique.",
-    "category": "uretim",
-    "french_level": "orta",
-    "title_tr": "Maket yapımcısı",
-    "summary_tr": "Hassas maket yapma işi. Fossé'de, Actual ajansı ile.",
-    "tasks_tr": [
-     "Maket yapmak",
-     "Hassas el işi"
-    ],
-    "schedule_tr": "",
-    "salary_tr": "",
-    "duration_tr": "Geçici iş (intérim)",
-    "apply_message_fr": "Bonjour, je suis intéressée par ce poste. J'ai plusieurs années d'expérience en travail minutieux en usine, comme le conditionnement et l'étiquetage. Je suis précise et rapide. Je suis disponible rapidement."
-   }
-  },
-  {
-   "source": "jobijoba",
-   "source_id": "e04f8b7f6194255b0bfbb6b1b6901031",
-   "title": "Chef de quai F/H",
-   "url": "https://www.jobijoba.com/fr/annonce/54/e04f8b7f6194255b0bfbb6b1b6901031",
-   "company": "Synergie Blois",
-   "city": "Mer",
-   "postal_code": "",
-   "lat": null,
-   "lon": null,
-   "contract": "Intérim",
-   "duration": "",
-   "salary": "",
-   "hours": "",
-   "description": "Nous recrutons pour notre client basé à MER un Chef de Quai F/H dans le cadre d'une mission d'intérim.Sous la responsabilité du Responsable de Quai, vous assurez l'organisation et le bon déroulement des activités afin de garantir la qualité des flux logistiques :\n- Animer, encadrer et accompagner une équipe de manutentionnaires, caristes et chefs d'équipe.\n- Organiser et piloter les opérations de chargement, déchargement et tri des marchandises.\n- Répartir les moyens humains et matériels selon les besoins d'exploitation.\n- Contrôler la conformité des chargements et assurer le suivi des opérations.\n- Identifier et remonter les anomalies rencontrées sur le quai.\n- Veiller au respect des consignes de sécurité, des procédures internes et de la réglementation sociale.\n- Garantir le respect des délais, des priorités et des objectifs de production.\n- Participer à l'intégration et à l'accompagnement des nouveaux collaborateurs.\n- Maintenir un climat de travail positif et favoriser la cohésion d'équipe.\n- Assurer un rôle de relais entre les équipes opérationnelles et la hiérarchie.",
-   "published": "2026-11-20",
-   "phone": "",
-   "extra": {
-    "first_published": "2026-11-20"
-   },
-   "uid": "jobijoba:e04f8b7f6194255b0bfbb6b1b6901031",
-   "distance_km": 18.4,
-   "fp": "6016ac3e7a909103",
-   "first_seen": "2026-11-21",
-   "ai": {
-    "uid": "jobijoba:e04f8b7f6194255b0bfbb6b1b6901031",
-    "suitable": false,
-    "score": 10,
-    "reason_fr": "C'est un poste d'encadrement d'équipe, hors de son profil.",
-    "category": "depo",
-    "french_level": "cok",
-    "title_tr": "Rampa şefi",
-    "summary_tr": "Mer'de bir depoda ekip yönetmek. Yönetici işi.",
-    "tasks_tr": [
-     "Ekibi yönetmek",
-     "Yükleme işini düzenlemek",
-     "Kontrol yapmak"
-    ],
-    "schedule_tr": "",
-    "salary_tr": "",
-    "duration_tr": "",
-    "apply_message_fr": ""
-   }
-  },
-  {
-   "source": "synergie",
-   "source_id": "688-945",
-   "title": "Responsable logistique F/H",
-   "url": "https://www.synergie.fr/trouver-un-emploi/responsable-logistique-f-h-mer-41500/offre-688-945",
-   "company": "Agence Synergie Blois",
-   "city": "Mer",
-   "postal_code": "41500",
-   "lat": null,
-   "lon": null,
-   "contract": "Interim",
-   "duration": "Du 30/11/2026 au 31/12/2026",
-   "salary": "25-30 K€",
-   "hours": "- Horaires en 2x8 du lundi au vendredi",
-   "description": "Descriptif du poste\nSous la responsabilité du Responsable de Quai, vous assurez l'organisation et le bon déroulement des activités afin de garantir la qualité des flux logistiques :\n- Animer, encadrer et accompagner une équipe de manutentionnaires, caristes et chefs d'équipe.\n- Organiser et piloter les opérations de chargement, déchargement et tri des marchandises.\n- Répartir les moyens humains et matériels selon les besoins d'exploitation.\n- Contrôler la conformité des chargements et assurer le suivi des opérations.\n- Identifier et remonter les anomalies rencontrées sur le quai.\n- Veiller au respect des consignes de sécurité, des procédures internes et de la réglementation sociale.\n- Garantir le respect des délais, des priorités et des objectifs de production.\n- Participer à l'intégration et à l'accompagnement des nouveaux collaborateurs.\n- Maintenir un climat de travail positif et favoriser la cohésion d'équipe.\n- Assurer un rôle de relais entre les équipes opérationnelles et la hiérarchie.\nProfil recherché\nVous justifiez d'une expérience réussie dans le management d'équipe en logistique, transport ou environnement industriel.\nVous êtes reconnu(e) pour :\n- Votre leadership naturel et votre sens de l'organisation.\n- Votre réactivité face aux imprévus.\n- Votre capacité à fédérer et motiver une équipe.\n- Votre rigueur et votre sens des responsabilités.\n- Votre aisance relationnelle et votre communication.\n- Votre maîtrise des activités de quai et des procédures logistiques.\nConditions du poste :\n- Poste à pourvoir dès que possible.\n- Horaires en 2x8 du lundi au vendredi.\n- Tickets Restaurants\n- 35 heures hebdomadaires avec heures supplémentaires possibles.\n- Manutention de produits volumineux et encombrants.\n- Mission d'intérim avec perspective d'embauche en CDI.\nVous aimez le terrain, les défis quotidiens et le management opérationnel ?\nN'attendez plus et transmettez-nous votre candidature dès aujourd'hui ! Une belle opportunité de rejoindre une structure dynamique où votre expertise logistique fera la différence.\nA propos de notre client\nNous recrutons pour notre client basé à MER un Chef de Quai F/H dans le cadre d'une mission d'intérim.",
-   "published": "2026-11-20",
-   "phone": "02 54 90 50 60",
-   "extra": {
-    "metier": "Responsable logistique",
-    "secteur": "Transports / Logistique",
-    "fin": "2026-12-31"
-   },
-   "uid": "synergie:688-945",
-   "distance_km": 18.4,
-   "fp": "07e38b859708b718",
-   "first_seen": "2026-11-21",
-   "ai": {
-    "uid": "synergie:688-945",
-    "suitable": false,
-    "score": 8,
-    "reason_fr": "Poste d'encadrement d'équipe (chef de quai) avec beaucoup de communication.",
-    "category": "depo",
-    "french_level": "cok",
-    "title_tr": "Rampa şefi",
-    "summary_tr": "Depoda bir ekibi yönetmek. İş Mer'de.",
-    "tasks_tr": [
-     "Ekibi yönetmek",
-     "Yüklemeyi organize etmek",
-     "Kontrol yapmak"
-    ],
-    "schedule_tr": "2x8, pazartesi-cuma, haftada 35 saat",
-    "salary_tr": "Yılda 25-30 bin €",
-    "duration_tr": "30/11/2026 - 31/12/2026",
-    "apply_message_fr": "Bonjour, je suis intéressée par votre offre à Mer. J'ai plusieurs années d'expérience en manutention et chargement de colis. J'accepte les horaires en 2x8. Merci pour votre réponse."
-   }
-  },
-  {
-   "source": "francetravail",
-   "source_id": "216RVWR",
-   "title": "Hôte de Caisse (h/f) (H/F)",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/216RVWR",
-   "company": "ADECCO",
-   "city": "Villebarou",
-   "postal_code": "41",
-   "lat": null,
-   "lon": null,
-   "contract": "Intérim",
-   "duration": "",
-   "salary": "",
-   "hours": "Temps partiel",
-   "description": "Adecco recherche un Hôte de caisse (h/f) à Villebarou :\nVos missions :\n - Vous contribuez à une expérience d'achat fluide, depuis l'accueil jusqu'à l'encaissement final.\n - Assurer l'ouverture et...",
-   "published": "2026-11-21",
-   "phone": "",
-   "extra": {
-    "origin": "France Travail"
-   },
-   "uid": "francetravail:216RVWR",
-   "distance_km": 4.3,
-   "fp": "6884d6d162fe79c6",
-   "first_seen": "2026-11-21",
-   "ai": {
-    "uid": "francetravail:216RVWR",
-    "suitable": false,
-    "score": 5,
-    "reason_fr": "Poste de caisse avec contact client, le français oral est central.",
-    "category": "diger",
-    "french_level": "cok",
-    "title_tr": "Kasiyer",
-    "summary_tr": "Villebarou'da mağazada kasa işi. Müşteri ile konuşulur.",
-    "tasks_tr": [
-     "Müşteri karşılamak",
-     "Kasa yapmak"
-    ],
-    "schedule_tr": "Yarım gün",
-    "salary_tr": "",
-    "duration_tr": "",
-    "apply_message_fr": ""
-   }
-  },
-  {
-   "source": "francetravail",
-   "source_id": "9055585",
-   "title": "Technicien d'usinage- aeronautique (h/f) (H/F)",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9055585",
-   "company": "",
-   "city": "Blois",
-   "postal_code": "41",
-   "lat": null,
-   "lon": null,
-   "contract": "Intérim",
-   "duration": "",
-   "salary": "",
-   "hours": "Non renseigné",
-   "description": "Technicien Process Usinage H/F ? Secteur PrototypesBasé chez PHINIA DELPHI FRANCE ? Site Onsite AdeccoVous êtes passionné par l?innovation, la mécanique de précision, mais aussi par des défis...",
-   "published": "2026-11-21",
-   "phone": "",
-   "extra": {
-    "origin": "AEROCONTACT"
-   },
-   "uid": "francetravail:9055585",
-   "distance_km": 0.0,
-   "fp": "80595b56e362f058",
-   "also_on": [
-    {
-     "source": "jobijoba",
-     "url": "https://www.jobijoba.com/fr/annonce/54/1d3ab93f13f1bf8faf25e7d9726c0932"
-    }
-   ],
-   "first_seen": "2026-11-21",
-   "ai": {
-    "uid": "francetravail:9055585",
-    "suitable": false,
-    "score": 5,
-    "reason_fr": "C'est un poste de technicien qui demande un diplôme et des compétences techniques.",
-    "category": "uretim",
-    "french_level": "cok",
-    "title_tr": "İşleme teknisyeni",
-    "summary_tr": "Teknik süreç işi. Blois'da PHINIA DELPHI'de.",
-    "tasks_tr": [
-     "Üretim süreci ayarlamak",
-     "Prototip takibi"
-    ],
-    "schedule_tr": "",
-    "salary_tr": "",
-    "duration_tr": "Geçici iş (intérim)",
-    "apply_message_fr": "Bonjour, je suis intéressée par votre offre. J'ai plusieurs années d'expérience en production en usine. Je suis sérieuse et disponible. Merci pour votre réponse."
-   }
-  },
-  {
-   "source": "francetravail",
-   "source_id": "216RTZZ",
-   "title": "Mécanicien Monteur de Machines (h/f) (H/F)",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/216RTZZ",
-   "company": "ADECCO",
-   "city": "Blois",
-   "postal_code": "41",
-   "lat": null,
-   "lon": null,
-   "contract": "Intérim",
-   "duration": "",
-   "salary": "",
-   "hours": "Temps plein",
-   "description": "Adecco recrute pour son client, dans le cadre d'une mission en intérim, un(e) Mécanicien Monteur de Machines (H/F) basé(e) à Blois, pour un poste en horaires de journée au sein d'un environnement...",
-   "published": "2026-11-21",
-   "phone": "",
-   "extra": {
-    "origin": "France Travail"
-   },
-   "uid": "francetravail:216RTZZ",
-   "distance_km": 0.0,
-   "fp": "23464d4b3a6ea6c2",
-   "also_on": [
-    {
-     "source": "jobijoba",
-     "url": "https://www.jobijoba.com/fr/annonce/54/bc7cd42e198b1aec0ef69e3cd36a9c6c"
-    }
-   ],
-   "first_seen": "2026-11-21",
-   "ai": {
-    "uid": "francetravail:216RTZZ",
-    "suitable": false,
-    "score": 5,
-    "reason_fr": "Poste de mécanicien monteur qui demande une qualification technique.",
-    "category": "uretim",
-    "french_level": "orta",
-    "title_tr": "Makine montaj tamircisi",
-    "summary_tr": "Makine montajı ve tamiri yapılır. İş Blois'da.",
-    "tasks_tr": [
-     "Makine monte etmek",
-     "Parça takmak"
-    ],
-    "schedule_tr": "Gündüz, tam gün",
-    "salary_tr": "",
-    "duration_tr": "Geçici iş (intérim)",
-    "apply_message_fr": "Bonjour, je suis intéressée par votre offre à Blois. J'ai plusieurs années d'expérience en production et conditionnement en intérim. Je suis rapide et sérieuse. Je reste disponible pour un entretien."
-   }
-  },
-  {
-   "source": "francetravail",
-   "source_id": "9070800",
-   "title": "Conducteur de bus H/F",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9070800",
-   "company": "ARTUS INTERIM BLOIS",
-   "city": "Blois",
-   "postal_code": "41",
-   "lat": null,
-   "lon": null,
-   "contract": "Intérim",
-   "duration": "",
-   "salary": "",
-   "hours": "Non renseigné",
-   "description": "ARTUS Intérim Blois recherche un conducteur de bus H/F pour dans entreprise du secteur du transport urbain.\nVos missions principales sont :\n-Transporter et accueillir les clients dans les meilleures...",
-   "published": "2026-11-21",
-   "phone": "",
-   "extra": {
-    "origin": "TALENTPLUG"
-   },
-   "uid": "francetravail:9070800",
-   "distance_km": 0.0,
-   "fp": "d3532e5a8ac06582",
-   "first_seen": "2026-11-21",
-   "ai": {
-    "uid": "francetravail:9070800",
-    "suitable": false,
-    "score": 5,
-    "reason_fr": "Poste de conducteur de bus qui exige un permis D et beaucoup de contact avec les clients.",
-    "category": "diger",
-    "french_level": "orta",
-    "title_tr": "Otobüs şoförü",
-    "summary_tr": "Blois şehir içinde otobüs kullanmak. Yolcuları taşımak.",
-    "tasks_tr": [
-     "Otobüs kullanmak",
-     "Yolcuları karşılamak"
-    ],
-    "schedule_tr": "",
-    "salary_tr": "",
-    "duration_tr": "Geçici iş (intérim)",
-    "apply_message_fr": ""
-   }
-  },
-  {
-   "source": "francetravail",
-   "source_id": "216RVXK",
-   "title": "Hôte d'Accueil (h/f) (H/F)",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/216RVXK",
-   "company": "ADECCO",
-   "city": "Blois",
-   "postal_code": "41",
-   "lat": null,
-   "lon": null,
-   "contract": "Intérim",
-   "duration": "",
-   "salary": "",
-   "hours": "Temps plein",
-   "description": "Adecco recrute pour son client, acteur du secteur de la location de logements, un(e) Hôte d'Accueil (H/F) basé(e) à Blois, pour une mission en intérim d'un mois en horaires de journée. Vous...",
-   "published": "2026-11-21",
-   "phone": "",
-   "extra": {
-    "origin": "France Travail"
-   },
-   "uid": "francetravail:216RVXK",
-   "distance_km": 0.0,
-   "fp": "37747215a2fbb207",
-   "also_on": [
-    {
-     "source": "francetravail",
-     "url": "https://candidat.francetravail.fr/offres/recherche/detail/216RVTH"
-    },
-    {
-     "source": "jobijoba",
-     "url": "https://www.jobijoba.com/fr/annonce/54/8b2df4d1752a23606902bf4b8f295d46"
-    },
-    {
-     "source": "jobijoba",
-     "url": "https://www.jobijoba.com/fr/annonce/54/dfbe0499a5517ef386b1f01568a7509a"
-    }
-   ],
-   "first_seen": "2026-11-21",
-   "ai": {
-    "uid": "francetravail:216RVXK",
-    "suitable": false,
-    "score": 3,
-    "reason_fr": "Poste d'accueil où le français est le cœur du métier.",
-    "category": "diger",
-    "french_level": "cok",
-    "title_tr": "Karşılama görevlisi",
-    "summary_tr": "Blois'ta konut kiralama şirketinde karşılama işi. Müşteri ile konuşulur.",
-    "tasks_tr": [
-     "Müşteri karşılamak",
-     "Telefon açmak"
-    ],
-    "schedule_tr": "Tam gün, gündüz",
-    "salary_tr": "",
-    "duration_tr": "1 ay",
-    "apply_message_fr": ""
-   }
-  },
-  {
-   "source": "francetravail",
-   "source_id": "216RYSF",
-   "title": "Hôte d'Accueil (h/f) (H/F)",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/216RYSF",
-   "company": "ADECCO",
-   "city": "Vineuil",
-   "postal_code": "41",
-   "lat": null,
-   "lon": null,
-   "contract": "Intérim",
-   "duration": "",
-   "salary": "",
-   "hours": "Temps plein",
-   "description": "Vos missions :\nGestion d'un stand avec une machine à billets, contact client direct, jeu sur inscription sur une tablette puis remise de dotations (2000 euros de cartes cadeaux à gagner)\nMission...",
-   "published": "2026-11-21",
-   "phone": "",
-   "extra": {
-    "origin": "France Travail"
-   },
-   "uid": "francetravail:216RYSF",
-   "distance_km": 3.1,
-   "fp": "46e9b8e043714f15",
-   "first_seen": "2026-11-21",
-   "ai": {
-    "uid": "francetravail:216RYSF",
-    "suitable": false,
-    "score": 3,
-    "reason_fr": "Animation de stand avec contact client direct, le français oral est central.",
-    "category": "diger",
-    "french_level": "cok",
-    "title_tr": "Stand görevlisi",
-    "summary_tr": "Vineuil'de stand işi. Müşteri ile oyun ve hediye dağıtımı.",
-    "tasks_tr": [
-     "Müşteri ile konuşmak",
-     "Tablette kayıt",
-     "Hediye vermek"
-    ],
-    "schedule_tr": "Tam gün",
-    "salary_tr": "",
-    "duration_tr": "",
-    "apply_message_fr": ""
-   }
-  },
-  {
-   "source": "francetravail",
-   "source_id": "9065596",
-   "title": "Mecanicien (H/F)",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9065596",
-   "company": "",
-   "city": "Blois",
-   "postal_code": "41",
-   "lat": null,
-   "lon": null,
-   "contract": "Intérim",
-   "duration": "",
-   "salary": "",
-   "hours": "Non renseigné",
-   "description": "Ce poste est basé dans une entreprise dynamique et en pleine expansion qui valorise le développement des compétences de ses employés.\nDescription du poste :\nEn tant que Mécanicien/ne H/F, vous serez...",
-   "published": "2026-11-21",
-   "phone": "",
-   "extra": {
-    "origin": "DIRECTEMPLOI"
-   },
-   "uid": "francetravail:9065596",
-   "distance_km": 0.0,
-   "fp": "1c6c7836c3a92f48",
-   "first_seen": "2026-11-21",
-   "ai": {
-    "uid": "francetravail:9065596",
-    "suitable": false,
-    "score": 3,
-    "reason_fr": "Poste de mécanicien qui demande une qualification technique.",
-    "category": "diger",
-    "french_level": "orta",
-    "title_tr": "Tamirci",
-    "summary_tr": "Blois'ta tamir işi. Teknik bilgi gerekir.",
-    "tasks_tr": [
-     "Araç tamiri",
-     "Bakım"
-    ],
-    "schedule_tr": "",
-    "salary_tr": "",
-    "duration_tr": "",
-    "apply_message_fr": ""
-   }
-  },
-  {
-   "source": "francetravail",
-   "source_id": "9039737",
-   "title": "Manager animateur / Manager animatrice de club sportif (H/F)",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9039737",
-   "company": "ESPACEO",
-   "city": "Blois",
-   "postal_code": "41",
-   "lat": null,
-   "lon": null,
-   "contract": "CDD",
-   "duration": "",
-   "salary": "",
-   "hours": "Non renseigné",
-   "description": "Offre collectée par La bonne alternance : Animer les équipes, traiter les remontées de terrain et assurer le suivi de la qualité de service dans une logique d'amélioration continue. Garantir...",
-   "published": "2026-11-21",
-   "phone": "",
-   "extra": {
-    "origin": "LABONNEALTERNANCE"
-   },
-   "uid": "francetravail:9039737",
-   "distance_km": 0.0,
-   "fp": "e03f82a2f0ec7327",
-   "first_seen": "2026-11-21",
-   "ai": {
-    "uid": "francetravail:9039737",
-    "suitable": false,
-    "score": 3,
-    "reason_fr": "Poste de management et d'animation où le français est central, en alternance.",
-    "category": "diger",
-    "french_level": "cok",
-    "title_tr": "Spor kulübü yöneticisi",
-    "summary_tr": "Spor kulübünde ekip yönetimi. Blois'da ESPACEO'da.",
-    "tasks_tr": [
-     "Ekip yönetmek",
-     "Müşteri hizmeti takibi"
-    ],
-    "schedule_tr": "",
-    "salary_tr": "",
-    "duration_tr": "Belirli süreli (CDD), çıraklık",
-    "apply_message_fr": "Bonjour, je suis intéressée par votre offre. Je suis sérieuse et motivée. Je suis disponible pour un entretien. Merci."
-   }
-  },
-  {
-   "source": "francetravail",
-   "source_id": "216RXMR",
-   "title": "Plombier (h/f) (H/F)",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/216RXMR",
-   "company": "ADECCO PME",
-   "city": "Blois",
-   "postal_code": "41",
-   "lat": null,
-   "lon": null,
-   "contract": "Intérim",
-   "duration": "",
-   "salary": "",
-   "hours": "Temps plein",
-   "description": "Adecco Blois BTP recrute pour son client, spécialisé dans la production et la distribution de vapeur et d'air conditionné, un(e) Plombier (H/F) en mission d'intérim à Blois (41000), pour intervenir...",
-   "published": "2026-11-21",
-   "phone": "",
-   "extra": {
-    "origin": "France Travail"
-   },
-   "uid": "francetravail:216RXMR",
-   "distance_km": 0.0,
-   "fp": "3348e3298f13d817",
-   "also_on": [
-    {
-     "source": "jobijoba",
-     "url": "https://www.jobijoba.com/fr/annonce/54/bc5324ad39cbece10da0760d933a616f"
-    }
-   ],
-   "first_seen": "2026-11-21",
-   "ai": {
-    "uid": "francetravail:216RXMR",
-    "suitable": false,
-    "score": 3,
-    "reason_fr": "Plombier est un métier qualifié qui demande un diplôme.",
-    "category": "diger",
-    "french_level": "orta",
-    "title_tr": "Tesisatçı",
-    "summary_tr": "Tesisat işleri. Blois'da Adecco ile.",
-    "tasks_tr": [
-     "Boru döşemek",
-     "Tamir yapmak"
-    ],
-    "schedule_tr": "Tam zamanlı",
-    "salary_tr": "",
-    "duration_tr": "Geçici iş (intérim)",
-    "apply_message_fr": "Bonjour, je suis intéressée par votre offre. Je suis sérieuse et travailleuse. Je suis disponible rapidement. Merci."
-   }
-  },
-  {
-   "source": "jobijoba",
-   "source_id": "4625eb726346001b6459ac9e60ec0c72",
-   "title": "Conducteur·rice de Pelle 100 Tonnes H/F",
-   "url": "https://www.jobijoba.com/fr/annonce/54/4625eb726346001b6459ac9e60ec0c72",
-   "company": "Aderim",
-   "city": "Blois",
-   "postal_code": "",
-   "lat": null,
-   "lon": null,
-   "contract": "Intérim",
-   "duration": "",
-   "salary": "De 12,31 € à 14 € de l'heure",
-   "hours": "",
-   "description": "100 tonnes selon les consignes de sécurité - Extraire et déplacer terre, sable, gravier et autres matériaux - Réaliser les excavations demandées sur le site -",
-   "published": "2026-11-20",
-   "phone": "",
-   "extra": {},
-   "uid": "jobijoba:4625eb726346001b6459ac9e60ec0c72",
-   "distance_km": 0.0,
-   "fp": "39ec62730af710af",
-   "first_seen": "2026-11-21",
-   "ai": {
-    "uid": "jobijoba:4625eb726346001b6459ac9e60ec0c72",
-    "suitable": false,
-    "score": 3,
-    "reason_fr": "Ce poste de conducteur d'engin de chantier (pelle 100 tonnes) demande un CACES et une expérience de conduite d'engins que la candidate n'a pas.",
-    "category": "diger",
-    "french_level": "orta",
-    "title_tr": "100 tonluk kepçe operatörü",
-    "summary_tr": "Şantiyede büyük kepçe kullanmak. İş Blois'da.",
-    "tasks_tr": [
-     "Toprak, kum, çakıl kazmak",
-     "Malzeme taşımak",
-     "Güvenlik kurallarına uymak"
-    ],
-    "schedule_tr": "",
-    "salary_tr": "Saatte 12,31 € - 14 €",
-    "duration_tr": "Geçici iş (intérim)",
-    "apply_message_fr": "Bonjour, je suis intéressée par vos missions d'intérim à Blois. J'ai plusieurs années d'expérience en manutention et en préparation de commandes. Je suis rapide, sérieuse et disponible pour tous les horaires. Je vous remercie de votre réponse."
-   }
-  },
-  {
-   "source": "hellowork",
-   "source_id": "85765177",
-   "title": "Mecanicien H/F",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85765177.html",
-   "company": "Interaction Intérim",
-   "city": "Blois",
-   "postal_code": "41",
-   "lat": null,
-   "lon": null,
-   "contract": "Intérim",
-   "duration": "",
-   "salary": "13 - 14 € / heure",
-   "hours": "Travail de jour",
-   "description": "",
-   "published": "2026-11-21",
-   "phone": "",
-   "extra": {},
-   "uid": "hellowork:85765177",
-   "distance_km": 0.0,
-   "fp": "e6e7834e7137c71d",
-   "also_on": [
-    {
-     "source": "jobijoba",
-     "url": "https://www.jobijoba.com/fr/annonce/54/5ee52a8ec6ea4de9d86504e0a2cf692d"
-    }
-   ],
-   "first_seen": "2026-11-21",
-   "ai": {
-    "uid": "hellowork:85765177",
-    "suitable": false,
-    "score": 3,
-    "reason_fr": "Poste de mécanicien qui demande une formation technique.",
-    "category": "diger",
-    "french_level": "orta",
-    "title_tr": "Tamirci",
-    "summary_tr": "Blois'da araç veya makine tamiri. Gündüz çalışma.",
-    "tasks_tr": [
-     "Tamir yapmak",
-     "Bakım yapmak"
-    ],
-    "schedule_tr": "Gündüz",
-    "salary_tr": "Saatlik 13-14 €",
-    "duration_tr": "Geçici iş (intérim)",
-    "apply_message_fr": ""
-   }
-  },
-  {
-   "source": "francetravail",
-   "source_id": "216RXPG",
-   "title": "Assistant Juridique (h/f) (H/F)",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/216RXPG",
-   "company": "ADECCO",
-   "city": "Blois",
-   "postal_code": "41",
-   "lat": null,
-   "lon": null,
-   "contract": "Intérim",
-   "duration": "",
-   "salary": "",
-   "hours": "Temps plein",
-   "description": "Adecco recherche pour son client basé à Blois un Chargé de gestion administratif juridique (h/f) :\nVos missions :\nGestion administratives : \n - Assurer le support administratif pour les...",
-   "published": "2026-11-21",
-   "phone": "",
-   "extra": {
-    "origin": "France Travail"
-   },
-   "uid": "francetravail:216RXPG",
-   "distance_km": 0.0,
-   "fp": "d52a5329172e5965",
-   "also_on": [
-    {
-     "source": "jobijoba",
-     "url": "https://www.jobijoba.com/fr/annonce/54/ecc5e3ce7d8578868175d782d6facc4d"
-    }
-   ],
-   "first_seen": "2026-11-21",
-   "ai": {
-    "uid": "francetravail:216RXPG",
-    "suitable": false,
-    "score": 2,
-    "reason_fr": "Poste administratif et juridique où le français écrit est central.",
-    "category": "diger",
-    "french_level": "cok",
-    "title_tr": "Hukuk asistanı",
-    "summary_tr": "Blois'ta büro işi. Evrak ve hukuk işleri yapılır.",
-    "tasks_tr": [
-     "Evrak hazırlamak",
-     "Dosya takibi"
-    ],
-    "schedule_tr": "Tam gün",
-    "salary_tr": "",
-    "duration_tr": "",
-    "apply_message_fr": ""
-   }
-  },
-  {
-   "source": "francetravail",
-   "source_id": "9051606",
-   "title": "Conducteur d'Engins H/F",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9051606",
-   "company": "Artus Interim",
-   "city": "Blois",
-   "postal_code": "41",
-   "lat": null,
-   "lon": null,
-   "contract": "Intérim",
-   "duration": "",
-   "salary": "",
-   "hours": "Non renseigné",
-   "description": "POSTE : Conducteur d'Engins H/F\nDESCRIPTION : ARTUS Intérim Blois recherche un Conducteur d'engins CACES R482 A, B, C, D, E ou F pour une entreprise du secteur du BTP. \nVos missions principales:...",
-   "published": "2026-11-21",
-   "phone": "",
-   "extra": {
-    "origin": "HELLOWORK"
-   },
-   "uid": "francetravail:9051606",
-   "distance_km": 0.0,
-   "fp": "04b5e13aaec09405",
-   "also_on": [
-    {
-     "source": "hellowork",
-     "url": "https://www.hellowork.com/fr-fr/emplois/85743942.html"
-    },
-    {
-     "source": "jobijoba",
-     "url": "https://www.jobijoba.com/fr/annonce/54/9022bcd39497a4f8872d428eb309e7ef"
-    }
-   ],
-   "first_seen": "2026-11-21",
-   "ai": {
-    "uid": "francetravail:9051606",
-    "suitable": false,
-    "score": 2,
-    "reason_fr": "Le CACES R482 est obligatoire pour conduire des engins.",
-    "category": "diger",
-    "french_level": "orta",
-    "title_tr": "İş makinesi operatörü",
-    "summary_tr": "İnşaat alanında iş makinesi kullanılır. İş Blois'da.",
-    "tasks_tr": [
-     "İş makinesi kullanmak"
-    ],
-    "schedule_tr": "",
-    "salary_tr": "",
-    "duration_tr": "Geçici iş (intérim)",
-    "apply_message_fr": "Bonjour, je suis intéressée par votre offre. J'ai plusieurs années d'expérience en manutention en intérim. Je suis disponible rapidement. Merci pour votre réponse."
-   }
-  },
-  {
-   "source": "francetravail",
-   "source_id": "9042410",
-   "title": "Mécanicien PL F/H",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9042410",
-   "company": "Groupe JTI",
-   "city": "Blois",
-   "postal_code": "41",
-   "lat": null,
-   "lon": null,
-   "contract": "CDD",
-   "duration": "",
-   "salary": "",
-   "hours": "Non renseigné",
-   "description": "Aujourd'hui, nous vous proposons un poste de Technicien mécanicien PL H/F sur le secteur de BLOIS (41) Au sein de l'atelier, vous assurez l'entretien, le diagnostic et la réparation des véhicules...",
-   "published": "2026-11-21",
-   "phone": "",
-   "extra": {
-    "origin": "1001INTERIMS"
-   },
-   "uid": "francetravail:9042410",
-   "distance_km": 0.0,
-   "fp": "277ef3c40d7dff8b",
-   "first_seen": "2026-11-21",
-   "ai": {
-    "uid": "francetravail:9042410",
-    "suitable": false,
-    "score": 2,
-    "reason_fr": "Poste de technicien mécanicien poids lourds qui demande une qualification.",
-    "category": "diger",
-    "french_level": "orta",
-    "title_tr": "Kamyon tamircisi",
-    "summary_tr": "Kamyonların bakım ve tamiri yapılır. İş Blois'da.",
-    "tasks_tr": [
-     "Arıza bulmak",
-     "Tamir etmek"
-    ],
-    "schedule_tr": "",
-    "salary_tr": "",
-    "duration_tr": "CDD",
-    "apply_message_fr": "Bonjour, je suis intéressée par votre offre. J'ai plusieurs années d'expérience en intérim dans l'industrie. Je suis sérieuse et rapide. Merci pour votre réponse."
-   }
-  },
-  {
-   "source": "francetravail",
-   "source_id": "9051605",
-   "title": "Plombier Chauffagiste H/F",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9051605",
-   "company": "Artus Interim",
-   "city": "Vineuil",
-   "postal_code": "41",
-   "lat": null,
-   "lon": null,
-   "contract": "Intérim",
-   "duration": "",
-   "salary": "",
-   "hours": "Non renseigné",
-   "description": "POSTE : Plombier Chauffagiste H/F\nDESCRIPTION : ARTUS INTERIM BLOIS recherche un plombier chauffagiste (H/F) pour un de ses clients spécialisé dans la construction \nVos missions principales sont...",
-   "published": "2026-11-21",
-   "phone": "",
-   "extra": {
-    "origin": "HELLOWORK"
-   },
-   "uid": "francetravail:9051605",
-   "distance_km": 3.1,
-   "fp": "2735c40a17bebce5",
-   "first_seen": "2026-11-21",
-   "ai": {
-    "uid": "francetravail:9051605",
-    "suitable": false,
-    "score": 2,
-    "reason_fr": "Métier qualifié de plombier chauffagiste.",
-    "category": "diger",
-    "french_level": "orta",
-    "title_tr": "Tesisatçı",
-    "summary_tr": "Su ve ısıtma tesisatı kurulur. İş Vineuil'de.",
-    "tasks_tr": [
-     "Boru döşemek",
-     "Kalorifer kurmak"
-    ],
-    "schedule_tr": "",
-    "salary_tr": "",
-    "duration_tr": "Geçici iş (intérim)",
-    "apply_message_fr": "Bonjour, je suis intéressée par votre offre. J'ai plusieurs années d'expérience en intérim. Je suis sérieuse et disponible. Merci pour votre réponse."
-   }
-  },
-  {
-   "source": "francetravail",
-   "source_id": "9070833",
-   "title": "TECHNICIEN CVC ITINERANT H/F",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9070833",
-   "company": "ARTUS INTERIM BLOIS",
-   "city": "Blois",
-   "postal_code": "41",
-   "lat": null,
-   "lon": null,
-   "contract": "Intérim",
-   "duration": "",
-   "salary": "",
-   "hours": "Non renseigné",
-   "description": "ARTUS Intérim Blois, recherche pour son client spécialisé en maintenance, un TECHNICIEN CVC Itinérant (H/F).\nVos missions principales seront :\n- Intervenir auprès d'une clientèle de professionnels...",
-   "published": "2026-11-21",
-   "phone": "",
-   "extra": {
-    "origin": "TALENTPLUG"
-   },
-   "uid": "francetravail:9070833",
-   "distance_km": 0.0,
-   "fp": "41245889fc21445c",
-   "first_seen": "2026-11-21",
-   "ai": {
-    "uid": "francetravail:9070833",
-    "suitable": false,
-    "score": 2,
-    "reason_fr": "Poste de technicien en maintenance qui demande une qualification technique.",
-    "category": "diger",
-    "french_level": "orta",
-    "title_tr": "Gezici ısıtma-klima teknisyeni",
-    "summary_tr": "Firmalarda ısıtma ve klima bakımı yapmak. Blois bölgesinde gezerek çalışmak.",
-    "tasks_tr": [
-     "Cihaz bakımı",
-     "Arıza onarımı"
-    ],
-    "schedule_tr": "",
-    "salary_tr": "",
-    "duration_tr": "Geçici iş (intérim)",
-    "apply_message_fr": ""
-   }
-  },
-  {
-   "source": "jobijoba",
-   "source_id": "17651772ea751c915e42f06cc86bdcec",
-   "title": "Mécanicien aéronautique",
-   "url": "https://www.jobijoba.com/fr/annonce/54/17651772ea751c915e42f06cc86bdcec",
-   "company": "Armée De Terre",
-   "city": "Blois",
-   "postal_code": "",
-   "lat": null,
-   "lon": null,
-   "contract": "Intérim",
-   "duration": "",
-   "salary": "",
-   "hours": "",
-   "description": "votre spécialité consiste à réaliser des actes de préparation et de maintenance simples sur les hélicoptères de l’armée de Terre. Vous êtes spécialisé pour",
-   "published": "2026-11-21",
-   "phone": "",
-   "extra": {
-    "metier": "Mécanicien aéronautique"
-   },
-   "uid": "jobijoba:17651772ea751c915e42f06cc86bdcec",
-   "distance_km": 0.0,
-   "fp": "cb660ce3be06f3be",
-   "first_seen": "2026-11-21",
-   "ai": {
-    "uid": "jobijoba:17651772ea751c915e42f06cc86bdcec",
-    "suitable": false,
-    "score": 2,
-    "reason_fr": "Poste de mécanicien aéronautique dans l'armée, avec formation technique et engagement militaire.",
-    "category": "diger",
-    "french_level": "orta",
-    "title_tr": "Helikopter tamircisi (ordu)",
-    "summary_tr": "Kara ordusunda helikopter bakımı yapmak. Yer Blois.",
-    "tasks_tr": [
-     "Helikopter bakımı",
-     "Basit onarımlar"
-    ],
-    "schedule_tr": "",
-    "salary_tr": "",
-    "duration_tr": "",
-    "apply_message_fr": ""
-   }
-  },
-  {
-   "source": "francetravail",
-   "source_id": "9049320",
-   "title": "Infirmier - Service Évaluation Personnes Âgées Personnes Handicapées CDD Renfort d'Un An H/F",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9049320",
-   "company": "CONSEIL DEPARTEMENTAL DE LOIR ET CHER",
-   "city": "Blois",
-   "postal_code": "41",
-   "lat": null,
-   "lon": null,
-   "contract": "CDD",
-   "duration": "",
-   "salary": "",
-   "hours": "Non renseigné",
-   "description": "POSTE : Infirmier - Service Évaluation Personnes Âgées Personnes Handicapées CDD Renfort d'Un An H/F\nDESCRIPTION : \nVotre défi\nAssurer des missions d'évaluation au sein du Service Évaluation...",
-   "published": "2026-11-21",
-   "phone": "",
-   "extra": {
-    "origin": "HELLOWORK"
-   },
-   "uid": "francetravail:9049320",
-   "distance_km": 0.0,
-   "fp": "7778324a41124a7a",
-   "first_seen": "2026-11-21",
-   "ai": {
-    "uid": "francetravail:9049320",
-    "suitable": false,
-    "score": 0,
-    "reason_fr": "Poste d'infirmier qui exige un diplôme d'État.",
-    "category": "diger",
-    "french_level": "cok",
-    "title_tr": "Hemşire",
-    "summary_tr": "Yaşlı ve engelli kişileri değerlendirme işi. İş Blois'da.",
-    "tasks_tr": [
-     "Kişileri değerlendirmek"
-    ],
-    "schedule_tr": "",
-    "salary_tr": "",
-    "duration_tr": "1 yıl CDD",
-    "apply_message_fr": "Bonjour, je suis intéressée par votre offre. J'ai plusieurs années d'expérience en intérim. Je suis sérieuse et motivée. Merci pour votre réponse."
-   }
-  },
-  {
-   "source": "hellowork",
-   "source_id": "85764074",
-   "title": "Remplacements pour des Médecins Urgentistes à Temps Plein pour Ex H/F",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85764074.html",
-   "company": "Actual group",
-   "city": "Blois",
-   "postal_code": "41",
-   "lat": null,
-   "lon": null,
-   "contract": "Intérim",
-   "duration": "1 mois",
-   "salary": "580 € / jour",
-   "hours": "",
-   "description": "",
-   "published": "2026-11-21",
-   "phone": "",
-   "extra": {},
-   "uid": "hellowork:85764074",
-   "distance_km": 0.0,
-   "fp": "9f3e6ae307ec15c3",
-   "also_on": [
-    {
-     "source": "jobijoba",
-     "url": "https://www.jobijoba.com/fr/annonce/54/35e02faabd9c21333a3c4e6a1f56fca1"
-    }
-   ],
-   "first_seen": "2026-11-21",
-   "ai": {
-    "uid": "hellowork:85764074",
-    "suitable": false,
-    "score": 0,
-    "reason_fr": "Poste de médecin urgentiste qui exige un diplôme de médecine.",
-    "category": "diger",
-    "french_level": "cok",
-    "title_tr": "Acil doktoru",
-    "summary_tr": "Acil serviste doktor olarak çalışmak. İş Blois'da.",
-    "tasks_tr": [
-     "Hastalara bakmak"
-    ],
-    "schedule_tr": "Tam gün",
-    "salary_tr": "Günlük 580 €",
-    "duration_tr": "1 ay",
-    "apply_message_fr": "Bonjour, je suis intéressée par votre offre. J'ai plusieurs années d'expérience en intérim. Je suis sérieuse et disponible. Merci pour votre réponse."
-   }
-  },
-  {
-   "source": "hellowork",
-   "source_id": "81510463",
-   "title": "Pharmacien d'Officine Intérim H/F",
-   "url": "https://www.hellowork.com/fr-fr/emplois/81510463.html",
-   "company": "Medijob",
-   "city": "Blois",
-   "postal_code": "41",
-   "lat": null,
-   "lon": null,
-   "contract": "Intérim",
-   "duration": "1 mois",
-   "salary": "31,46 - 37,51 € / heure",
-   "hours": "",
-   "description": "",
-   "published": "2026-11-21",
-   "phone": "",
-   "extra": {},
-   "uid": "hellowork:81510463",
-   "distance_km": 0.0,
-   "fp": "376767f1b843a723",
-   "first_seen": "2026-11-21",
-   "ai": {
-    "uid": "hellowork:81510463",
-    "suitable": false,
-    "score": 0,
-    "reason_fr": "Poste de pharmacien qui exige un diplôme d'État.",
-    "category": "diger",
-    "french_level": "cok",
-    "title_tr": "Eczacı (geçici iş)",
-    "summary_tr": "Blois'ta bir eczanede eczacı olarak çalışmak. Diploma gerekli.",
-    "tasks_tr": [
-     "İlaç vermek",
-     "Müşterilere bilgi vermek"
-    ],
-    "schedule_tr": "",
-    "salary_tr": "Saatte 31,46 - 37,51 €",
-    "duration_tr": "1 ay",
-    "apply_message_fr": ""
-   }
-  },
-  {
-   "source": "hellowork",
-   "source_id": "85755778",
-   "title": "Aide-Soignant H/F",
-   "url": "https://www.hellowork.com/fr-fr/emplois/85755778.html",
-   "company": "Actual group",
-   "city": "Blois",
-   "postal_code": "41",
-   "lat": null,
-   "lon": null,
-   "contract": "Intérim",
-   "duration": "1 mois",
-   "salary": "20 000 - 30 000 € / an",
-   "hours": "",
-   "description": "",
-   "published": "2026-11-21",
-   "phone": "",
-   "extra": {},
-   "uid": "hellowork:85755778",
-   "distance_km": 0.0,
-   "fp": "abebe5660be40c3e",
-   "also_on": [
-    {
-     "source": "jobijoba",
-     "url": "https://www.jobijoba.com/fr/annonce/54/0fe196617ad08222b50a7cb64cadc347"
-    }
-   ],
-   "first_seen": "2026-11-21",
-   "ai": {
-    "uid": "hellowork:85755778",
-    "suitable": false,
-    "score": 0,
-    "reason_fr": "Le poste d'aide-soignant demande un diplôme obligatoire.",
-    "category": "diger",
-    "french_level": "cok",
-    "title_tr": "Hasta bakıcı",
-    "summary_tr": "Blois'ta hasta bakımı. Diploma gerekli.",
-    "tasks_tr": [
-     "Hastalara bakmak"
-    ],
-    "schedule_tr": "",
-    "salary_tr": "Yılda 20 000 - 30 000 €",
-    "duration_tr": "1 ay",
-    "apply_message_fr": ""
-   }
-  },
-  {
-   "source": "jobijoba",
-   "source_id": "491ad671b4105b09d7ed147c1a0d95a4",
-   "title": "FORMATEUR ELECTROTECHNIQUE",
-   "url": "https://www.jobijoba.com/fr/annonce/54/491ad671b4105b09d7ed147c1a0d95a4",
-   "company": "FRANGELI",
-   "city": "Blois",
-   "postal_code": "",
-   "lat": null,
-   "lon": null,
-   "contract": "",
-   "duration": "",
-   "salary": "",
-   "hours": "",
-   "description": "Notre client, leader dans le secteur de la formation professionnelle continue dans les domaines de la Production et de la Maintenance des systèmes",
-   "published": "2026-11-17",
-   "phone": "",
-   "extra": {
-    "metier": "Formateur"
-   },
-   "uid": "jobijoba:491ad671b4105b09d7ed147c1a0d95a4",
-   "distance_km": 0.0,
-   "fp": "df7c636f3f1faa0b",
-   "first_seen": "2026-11-21",
-   "ai": {
-    "uid": "jobijoba:491ad671b4105b09d7ed147c1a0d95a4",
-    "suitable": false,
-    "score": 0,
-    "reason_fr": "Poste de formateur technique qui demande diplôme et beaucoup de français.",
-    "category": "diger",
-    "french_level": "cok",
-    "title_tr": "Elektrik eğitmeni",
-    "summary_tr": "Blois'ta elektrik dersi vermek. Diploma gerekli.",
-    "tasks_tr": [
-     "Ders vermek"
-    ],
-    "schedule_tr": "",
-    "salary_tr": "",
-    "duration_tr": "",
-    "apply_message_fr": ""
-   }
-  },
-  {
-   "source": "jobijoba",
-   "source_id": "bc1365be196ebf3de2799c918ad3450d",
-   "title": "Acheteur Matières Premières",
-   "url": "https://www.jobijoba.com/fr/annonce/54/bc1365be196ebf3de2799c918ad3450d",
-   "company": "LHH",
-   "city": "Blois",
-   "postal_code": "",
-   "lat": null,
-   "lon": null,
-   "contract": "",
-   "duration": "",
-   "salary": "",
-   "hours": "",
-   "description": "Management de transition, et évaluation d'expert.E.S, cadres et dirigeant.E.S, recherche pour son client un Acheteur Matières Premières et Emballages",
-   "published": "2026-11-21",
-   "phone": "",
-   "extra": {
-    "metier": "Acheteur"
-   },
-   "uid": "jobijoba:bc1365be196ebf3de2799c918ad3450d",
-   "distance_km": 0.0,
-   "fp": "f77416260d80da95",
-   "first_seen": "2026-11-21",
-   "ai": {
-    "uid": "jobijoba:bc1365be196ebf3de2799c918ad3450d",
-    "suitable": false,
-    "score": 0,
-    "reason_fr": "Poste de cadre acheteur qui exige diplôme et français écrit.",
-    "category": "diger",
-    "french_level": "cok",
-    "title_tr": "Satın alma uzmanı",
-    "summary_tr": "Blois'ta hammadde satın almak. Büro işi.",
-    "tasks_tr": [
-     "Tedarikçi bulmak",
-     "Pazarlık yapmak"
-    ],
-    "schedule_tr": "",
-    "salary_tr": "",
-    "duration_tr": "",
-    "apply_message_fr": ""
-   }
-  },
-  {
-   "source": "jobijoba",
-   "source_id": "8d88f4c3b233ee2f0f7d231c31a22ecd",
-   "title": "Aide-soignant (H/F)",
-   "url": "https://www.jobijoba.com/fr/annonce/54/8d88f4c3b233ee2f0f7d231c31a22ecd",
-   "company": "ACTUAL MEDICAL TOURS",
-   "city": "Blois",
-   "postal_code": "",
-   "lat": null,
-   "lon": null,
-   "contract": "Intérim",
-   "duration": "",
-   "salary": "",
-   "hours": "",
-   "description": "et paramédical dans toute la France et les DROM grâce à un réseau de plus de 600 agences. Aujourd'hui, nous recrutons des Aides-soignants H/F pour des",
-   "published": "2026-11-21",
-   "phone": "",
-   "extra": {
-    "metier": "Aide soignant"
-   },
-   "uid": "jobijoba:8d88f4c3b233ee2f0f7d231c31a22ecd",
-   "distance_km": 0.0,
-   "fp": "0bf313f98cae5df8",
-   "first_seen": "2026-11-21",
-   "ai": {
-    "uid": "jobijoba:8d88f4c3b233ee2f0f7d231c31a22ecd",
-    "suitable": false,
-    "score": 0,
-    "reason_fr": "Le poste d'aide-soignant exige un diplôme obligatoire.",
-    "category": "diger",
-    "french_level": "cok",
-    "title_tr": "Hasta bakıcı",
-    "summary_tr": "Blois'ta hasta bakımı. Diploma gerekli.",
-    "tasks_tr": [
-     "Hastalara bakmak"
-    ],
-    "schedule_tr": "",
-    "salary_tr": "",
-    "duration_tr": "",
-    "apply_message_fr": ""
-   }
-  },
-  {
-   "source": "jobijoba",
-   "source_id": "f3dbf0d9785275d7ef2b6831692cf43e",
-   "title": "MÉCANICIEN PL H/F",
-   "url": "https://www.jobijoba.com/fr/annonce/54/f3dbf0d9785275d7ef2b6831692cf43e",
-   "company": "CRIT BLOIS",
-   "city": "Blois",
-   "postal_code": "",
-   "lat": null,
-   "lon": null,
-   "contract": "Intérim",
-   "duration": "",
-   "salary": "",
-   "hours": "",
-   "description": "partenaires, comptent sur nous pour trouver les talents dont ils ont besoin. Avec plus de 400 nouvelles offres d'emploi A propos du poste : Notre agence",
-   "published": "2026-11-20",
-   "phone": "",
-   "extra": {
-    "metier": "Mécanicien"
-   },
-   "uid": "jobijoba:f3dbf0d9785275d7ef2b6831692cf43e",
-   "distance_km": 0.0,
-   "fp": "ee07f71ada6739cb",
-   "first_seen": "2026-11-21",
-   "ai": {
-    "uid": "jobijoba:f3dbf0d9785275d7ef2b6831692cf43e",
-    "suitable": false,
-    "score": 0,
-    "reason_fr": "Poste de mécanicien poids lourd qui demande une qualification technique.",
-    "category": "diger",
-    "french_level": "orta",
-    "title_tr": "Kamyon tamircisi",
-    "summary_tr": "Blois'ta kamyon tamiri. Meslek diploması gerekli.",
-    "tasks_tr": [
-     "Kamyon tamir etmek"
-    ],
-    "schedule_tr": "",
-    "salary_tr": "",
-    "duration_tr": "",
-    "apply_message_fr": ""
-   }
-  },
-  {
-   "source": "jobijoba",
-   "source_id": "b33fa6d0332b7b422ef74c942a292e94",
-   "title": "Ingénieur de production informatique (H/F)",
-   "url": "https://www.jobijoba.com/fr/annonce/54/b33fa6d0332b7b422ef74c942a292e94",
-   "company": "Inetum",
-   "city": "Blois",
-   "postal_code": "",
-   "lat": null,
-   "lon": null,
-   "contract": "",
-   "duration": "",
-   "salary": "",
-   "hours": "",
-   "description": "Description du poste Dans le cadre du renforcement d’une équipe en charge de la production applicative, nous recherchons un profil Ingénieur de",
-   "published": "2026-11-21",
-   "phone": "",
-   "extra": {
-    "metier": "Ingénieur production"
-   },
-   "uid": "jobijoba:b33fa6d0332b7b422ef74c942a292e94",
-   "distance_km": 0.0,
-   "fp": "9545eb7df23d535c",
-   "first_seen": "2026-11-21",
-   "ai": {
-    "uid": "jobijoba:b33fa6d0332b7b422ef74c942a292e94",
-    "suitable": false,
-    "score": 0,
-    "reason_fr": "Poste d'ingénieur en informatique qui exige un diplôme supérieur.",
-    "category": "diger",
-    "french_level": "cok",
-    "title_tr": "Bilgisayar mühendisi",
-    "summary_tr": "Inetum firmasında bilgisayar sistemleriyle çalışmak. Yer Blois.",
-    "tasks_tr": [
-     "Yazılımları takip etmek"
-    ],
-    "schedule_tr": "",
-    "salary_tr": "",
-    "duration_tr": "",
-    "apply_message_fr": ""
    }
   }
  ]
