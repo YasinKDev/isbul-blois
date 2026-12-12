@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T04:47:55+00:00",
+ "updated": "2026-12-12T20:40:45+00:00",
  "offers": [
   {
    "source": "francetravail",
@@ -323,6 +323,791 @@
    "uid": "jobijoba:98cd5db6f0b05a12aacfc52ce30d6ec8",
    "distance_km": 0.0,
    "fp": "5e342ead2ba7ca46",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "source": "francetravail",
+   "source_id": "217PDZG",
+   "title": "Téléconseiller (h/f) (H/F)",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/217PDZG",
+   "company": "ADECCO",
+   "city": "Blois",
+   "postal_code": "41",
+   "lat": null,
+   "lon": null,
+   "contract": "Intérim",
+   "duration": "",
+   "salary": "",
+   "hours": "Temps plein",
+   "description": "Adecco recherche pour son client basé à Blois un Téléconseiller (h/f) :\nVos missions :\n Vous serez donc chargé(e) de :\n - Assurer l'accueil téléphonique des locataires :\n - Prendre en charge les...",
+   "published": "2026-12-12",
+   "phone": "",
+   "extra": {
+    "origin": "France Travail"
+   },
+   "uid": "francetravail:217PDZG",
+   "distance_km": 0.0,
+   "fp": "73824bfdf2a27331",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "source": "francetravail",
+   "source_id": "9730363",
+   "title": "Cours particuliers en AIDE AUX DEVOIRS en classe de CE2 à BLOIS (41000) (H/F)",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9730363",
+   "company": "Anacours Blois",
+   "city": "Blois",
+   "postal_code": "41",
+   "lat": null,
+   "lon": null,
+   "contract": "CDD",
+   "duration": "",
+   "salary": "",
+   "hours": "Non renseigné",
+   "description": "Expert du soutien scolaire en France, Anacours recrute un enseignant en AIDE AUX DEVOIRS pour donner des cours particuliers à domicile à BLOIS (41000) pour un élève en classe de CE2.\nVous avez validé...",
+   "published": "2026-12-12",
+   "phone": "",
+   "extra": {
+    "origin": "ALADOM"
+   },
+   "uid": "francetravail:9730363",
+   "distance_km": 0.0,
+   "fp": "760ecd86b52ec348",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "source": "francetravail",
+   "source_id": "9730358",
+   "title": "Cours particuliers en AIDE AUX DEVOIRS en classe de CM1 à BLOIS (41000) (H/F)",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9730358",
+   "company": "Anacours Blois",
+   "city": "Blois",
+   "postal_code": "41",
+   "lat": null,
+   "lon": null,
+   "contract": "CDD",
+   "duration": "",
+   "salary": "",
+   "hours": "Non renseigné",
+   "description": "Expert du soutien scolaire en France, Anacours recrute un enseignant en AIDE AUX DEVOIRS pour donner des cours particuliers à domicile à BLOIS (41000) pour un élève en classe de CM1.\nVous avez validé...",
+   "published": "2026-12-12",
+   "phone": "",
+   "extra": {
+    "origin": "ALADOM"
+   },
+   "uid": "francetravail:9730358",
+   "distance_km": 0.0,
+   "fp": "8a9c743c90678fe8",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "source": "francetravail",
+   "source_id": "9736191",
+   "title": "Aide à domicile (H/F)",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9736191",
+   "company": "",
+   "city": "Valloire-Sur-Cisse",
+   "postal_code": "41",
+   "lat": null,
+   "lon": null,
+   "contract": "CDD",
+   "duration": "",
+   "salary": "",
+   "hours": "Non renseigné",
+   "description": "INSTAN AIDE À DOMICILE recrute un(e) Aide à domicile (H/F) en CDD à temps partiel.\nNotre mission : aider des personnes de tous âges qui rentrent chez elles après une hospitalisation à gérer leur...",
+   "published": "2026-12-12",
+   "phone": "",
+   "extra": {
+    "origin": "DIRECTEMPLOI"
+   },
+   "uid": "francetravail:9736191",
+   "distance_km": 11.2,
+   "fp": "7ecfb310d9a5fa6b",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "source": "francetravail",
+   "source_id": "9740280",
+   "title": "comptable H/F",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9740280",
+   "company": "ARTUS INTERIM BLOIS",
+   "city": "Blois",
+   "postal_code": "41",
+   "lat": null,
+   "lon": null,
+   "contract": "Intérim",
+   "duration": "",
+   "salary": "",
+   "hours": "Non renseigné",
+   "description": "ARTUS INTERIM Blois recherche un comptable H/F pour une entreprise dans le secteur de l'industrie agroalimentaire. \nVos missions principales sont : \n- Archiver et saisir les données sur les...",
+   "published": "2026-12-12",
+   "phone": "",
+   "extra": {
+    "origin": "TALENTPLUG"
+   },
+   "uid": "francetravail:9740280",
+   "distance_km": 0.0,
+   "fp": "220f2d17b2de8254",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "source": "francetravail",
+   "source_id": "9693352",
+   "title": "Agent de Production H/F",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9693352",
+   "company": "Crit",
+   "city": "Blois",
+   "postal_code": "41",
+   "lat": null,
+   "lon": null,
+   "contract": "Intérim",
+   "duration": "",
+   "salary": "",
+   "hours": "Non renseigné",
+   "description": "POSTE : Agent de Production H/F\nDESCRIPTION : Dans le cadre du développement de son activité, nous recherchons pour notre client, spécialisé dans le secteur agro alimentaire, des agents de production...",
+   "published": "2026-12-11",
+   "phone": "",
+   "extra": {
+    "origin": "HELLOWORK"
+   },
+   "uid": "francetravail:9693352",
+   "distance_km": 0.0,
+   "fp": "550086c991a14806",
+   "also_on": [
+    {
+     "source": "francetravail",
+     "url": "https://candidat.francetravail.fr/offres/recherche/detail/9582942"
+    },
+    {
+     "source": "crit",
+     "url": "https://www.crit-job.com/offres/b06ade11-be5d-4a37-9aaa-2e6b1091a557"
+    },
+    {
+     "source": "crit",
+     "url": "https://www.crit-job.com/offres/7d0a5ab9-6e2a-4035-b4a1-6b2fa1578a98"
+    },
+    {
+     "source": "hellowork",
+     "url": "https://www.hellowork.com/fr-fr/emplois/86384601.html"
+    },
+    {
+     "source": "meteojob",
+     "url": "https://www.meteojob.com/jobs/58600276"
+    },
+    {
+     "source": "meteojob",
+     "url": "https://www.meteojob.com/jobs/58538709"
+    },
+    {
+     "source": "jobijoba",
+     "url": "https://www.jobijoba.com/fr/annonce/54/12dba905f317f60dab8bb28df3d89870"
+    }
+   ],
+   "first_seen": "2026-12-12"
+  },
+  {
+   "source": "francetravail",
+   "source_id": "9669725",
+   "title": "Opérateur Chocolaterie H/F",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9669725",
+   "company": "",
+   "city": "Blois",
+   "postal_code": "41",
+   "lat": null,
+   "lon": null,
+   "contract": "Intérim",
+   "duration": "",
+   "salary": "",
+   "hours": "Non renseigné",
+   "description": "Dans le cadre du développement de son activité, nous recherchons pour notre client, spécialisé dans le secteur de l'agroalimentaire, un opérateur.\n- Missions :\n- Fabrication de chocolats &...",
+   "published": "2026-12-10",
+   "phone": "",
+   "extra": {
+    "origin": "DIRECTEMPLOI"
+   },
+   "uid": "francetravail:9669725",
+   "distance_km": 0.0,
+   "fp": "fec5abd8109cafd3",
+   "also_on": [
+    {
+     "source": "jobijoba",
+     "url": "https://www.jobijoba.com/fr/annonce/54/4694693e3c844d1aa83faf9ebd2c3d6a"
+    }
+   ],
+   "first_seen": "2026-12-12"
+  },
+  {
+   "source": "francetravail",
+   "source_id": "9633541",
+   "title": "Superviseur logistique - transport H/F",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9633541",
+   "company": "",
+   "city": "Blois",
+   "postal_code": "41",
+   "lat": null,
+   "lon": null,
+   "contract": "Intérim",
+   "duration": "",
+   "salary": "",
+   "hours": "Non renseigné",
+   "description": "Dans le cadre du développement de son activité, nous recherchons pour notre client, spécialisé dans le transport et la logistique, un Superviseur logistique - transport à BLOIS en intérim....",
+   "published": "2026-12-09",
+   "phone": "",
+   "extra": {
+    "origin": "DIRECTEMPLOI"
+   },
+   "uid": "francetravail:9633541",
+   "distance_km": 0.0,
+   "fp": "3ae814122cc47209",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "source": "francetravail",
+   "source_id": "9619659",
+   "title": "Agent Support aux Opérations H/F",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9619659",
+   "company": "Crit",
+   "city": "Blois",
+   "postal_code": "41",
+   "lat": null,
+   "lon": null,
+   "contract": "Intérim",
+   "duration": "",
+   "salary": "",
+   "hours": "Non renseigné",
+   "description": "POSTE : Agent Support aux Opérations H/F\nDESCRIPTION : Dans le cadre du renforcement de ses équipes opérationnelles, nous recherchons un(e) Agent Support aux Opérations pour accompagner l'activité du...",
+   "published": "2026-12-09",
+   "phone": "",
+   "extra": {
+    "origin": "HELLOWORK"
+   },
+   "uid": "francetravail:9619659",
+   "distance_km": 0.0,
+   "fp": "f8f7ce63c8474e3a",
+   "also_on": [
+    {
+     "source": "crit",
+     "url": "https://www.crit-job.com/offres/8d26430f-d194-43d0-8e66-be0611b69240"
+    },
+    {
+     "source": "meteojob",
+     "url": "https://www.meteojob.com/jobs/58529037"
+    }
+   ],
+   "first_seen": "2026-12-12"
+  },
+  {
+   "source": "francetravail",
+   "source_id": "9582636",
+   "title": "Agent de Fabrication H/F",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9582636",
+   "company": "Crit",
+   "city": "Blois",
+   "postal_code": "41",
+   "lat": null,
+   "lon": null,
+   "contract": "Intérim",
+   "duration": "",
+   "salary": "",
+   "hours": "Non renseigné",
+   "description": "POSTE : Agent de Fabrication H/F\nDESCRIPTION : Dans le cadre du développement de son activité, nous recherchons pour notre client, spécialisé dans le secteur de la production industrielle, un Agent...",
+   "published": "2026-12-08",
+   "phone": "",
+   "extra": {
+    "origin": "HELLOWORK"
+   },
+   "uid": "francetravail:9582636",
+   "distance_km": 0.0,
+   "fp": "e7572326e541cc21",
+   "also_on": [
+    {
+     "source": "crit",
+     "url": "https://www.crit-job.com/offres/86cd248c-cfc3-415d-9665-8f5da7d39442"
+    },
+    {
+     "source": "meteojob",
+     "url": "https://www.meteojob.com/jobs/58538706"
+    }
+   ],
+   "first_seen": "2026-12-12"
+  },
+  {
+   "source": "francetravail",
+   "source_id": "9547989",
+   "title": "Plombier chauffagiste H/F",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9547989",
+   "company": "",
+   "city": "Vineuil",
+   "postal_code": "41",
+   "lat": null,
+   "lon": null,
+   "contract": "Intérim",
+   "duration": "",
+   "salary": "",
+   "hours": "Non renseigné",
+   "description": "Description du poste\nARTUS INTERIM BLOIS recherche un plombier chauffagiste (H/F) pour un de ses clients spécialisé dans la construction\nVos missions principales sont :\n- Installer, entretenir et...",
+   "published": "2026-12-06",
+   "phone": "",
+   "extra": {
+    "origin": "DIRECTEMPLOI"
+   },
+   "uid": "francetravail:9547989",
+   "distance_km": 3.1,
+   "fp": "2552018914e19417",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "source": "francetravail",
+   "source_id": "9499670",
+   "title": "Mécanicien Engins TP H/F",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9499670",
+   "company": "Adwork's Travail Temporaire",
+   "city": "Blois",
+   "postal_code": "41",
+   "lat": null,
+   "lon": null,
+   "contract": "Intérim",
+   "duration": "",
+   "salary": "",
+   "hours": "Non renseigné",
+   "description": "POSTE : Mécanicien Engins TP H/F\nDESCRIPTION : Nous recherchons pour l'un de nos clients un Mécanicien Engins TP (H/F) sur le secteur de Blois \nVos missions : \nAssurer l'entretien courant et...",
+   "published": "2026-12-05",
+   "phone": "",
+   "extra": {
+    "origin": "HELLOWORK"
+   },
+   "uid": "francetravail:9499670",
+   "distance_km": 0.0,
+   "fp": "674892328bd15ee1",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "source": "adecco",
+   "source_id": "2153842201",
+   "title": "Assistant Comptable (h/f)",
+   "url": "https://www.adecco.com/fr-fr/offres-emploi/assistant-comptable-h-f-blois-loir-et-cher/2153842201",
+   "company": "Adecco",
+   "city": "Blois",
+   "postal_code": "41000",
+   "lat": 47.5813,
+   "lon": 1.3049,
+   "contract": "CDI",
+   "duration": "",
+   "salary": "",
+   "hours": "Temps partiel · Jour",
+   "description": "Votre mission\nAdecco recherche un Assistant Comptable (h/f) sur Blois :\nAu sein d'un établissement religieux, vous travaillerez sous l'autorité de l'évêque concernant les finances.\nVos missions :\n- Enregistrement des pièces comptables après contrôle\n- Préparation du règlement des factures fournisseurs\n- Enregistrement et suivi comptable des différents dons\n- Encaissement des chèques et des espèces\n- Réalisation des rapprochements bancaires\n- Suivi comptable des flux financiers avec les paroisses\n- Classement et archivage des documents comptables\nContrat : CDI temps partiel 50%\nVotre profil\nVotre profil :\n- De formation comptable bac+2, vous disposez d'une première expérience et vos aptitudes relationnelles sont reconnues\n- Vous adhérez au valeurs de l'Eglise catholique\n- Capacité relationnelles et diplomatiques (en particulier avec les prêtres, les bénévoles et interlocuteurs en paroisse)\n- Organisation et rigueur\n- Adaptabilité et écoute\n- Esprit d'équipe\n- Sens de la discrétion\n- Très bonne maitrise des outils bureautiques (Word, Excel, Outlook) et logiciels comptables",
+   "published": "2026-12-10",
+   "phone": "",
+   "extra": {
+    "secteur": "Gestion - Comptabilité",
+    "postes": 1,
+    "debut_asap": true,
+    "postuler": "https://candidat.fr.adecco.com/apply?OF=2153842201",
+    "agence": "ADFR_169",
+    "debut": "2026-12-10"
+   },
+   "uid": "adecco:2153842201",
+   "distance_km": 2.4,
+   "fp": "3259e4a6e777c892",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "source": "hellowork",
+   "source_id": "86293852",
+   "title": "Cariste - Preparateur H/F",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86293852.html",
+   "company": "Partnaire",
+   "city": "Le Controis-en-Sologne",
+   "postal_code": "41120",
+   "lat": null,
+   "lon": null,
+   "contract": "Intérim",
+   "duration": "",
+   "salary": "13 € / heure",
+   "hours": "Travail de jour",
+   "description": "Les missions du poste\n Partnaire, chercheur de talents en CDI, CDD et Intérim, vous propose de nombreuses opportunités d'emploi quel que soit votre métier, votre secteur d'activité et votre expérience.\nle groupe D'AUCY est spécialisé dans les activités de conditionnement et de logistique pour les produits alimentaires \nNotre agence Partnaire de Contres recrute un cariste avec le caces 3 et 5 H/F. \nMissions confiées : \n- Préparer les commandes en fonction des priorités et en respectant les consignes et spécificités clients \n- Gérer le stock \n- Enregistrer les mouvements dans le Système Informatique Embarqué \n- Procéder à des opérations manuelles et de manutention en fonction des besoins (port de charge répétée) \n- Respecter les consignes de sécurité \n- En relation avec les chauffeurs transporteurs, le service expédition et le service conditionnement \nHoraires : 05h00 - 12h20 - ET 12H15 - 19H35 \nTaux horaire : à partir de 12.89 à 13,063 \n+ primes de panier à 4,92 \n+ Prime habillage à 0.165 / jour \n+ indemnité de transport selon les KM A/R \nVous devez disposer du CACES 1/3 et 5 obligatoire.\n Le profil recherché\n Nous recherchons un candidat titulaire d'un BAC, profil débutant accepté. La rigueur, la réactivité et le sens des responsabilités sont des qualités essentielles pour ce poste.Les compétences et qualités attendues : - Etre à l'aise avec l'informatique - Travail en équipe - Rigueur et réactivité - Sens des responsabilitésMes avantages :- Une mutuelle santé / une prévoyance- Un CET, compte épargne temps qui rémunère votre épargne à 5%- Des indemnités de fin de mission à hauteur de 10%- Des chèques cadeaux parrainage jusqu'à 100 euros- Un comité d'entreprise dès le premier mois de mission\n Bienvenue chez Partnaire\n Partnaire, chercheur de talents en CDI, CDD et Intérim, vous propose de nombreuses opportunités d'emploi quel que soit votre métier, votre secteur d'activité et votre expérience.\n Mais aussi...\n CSE CET MUTUELLE",
+   "published": "2026-12-08",
+   "phone": "",
+   "extra": {
+    "employmentType": [
+     "TEMPORARY",
+     "FULL_TIME"
+    ]
+   },
+   "uid": "hellowork:86293852",
+   "distance_km": 19.9,
+   "fp": "bcb06490e67a4d7f",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "source": "hellowork",
+   "source_id": "86395039",
+   "title": "Opérateur de Production H/F",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86395039.html",
+   "company": "Partnaire",
+   "city": "Le Controis-en-Sologne",
+   "postal_code": "41120",
+   "lat": null,
+   "lon": null,
+   "contract": "Intérim",
+   "duration": "",
+   "salary": "12,51 € / heure",
+   "hours": "Travail de jour",
+   "description": "Les missions du poste\n Partnaire, chercheur de talents en CDI, CDD et Intérim, vous propose de nombreuses opportunités d'emploi quel que soit votre métier, votre secteur d'activité et votre expérience.\nPartnaire Contres recrute pour l'un de ses clients leader dans le revêtement anti adhésif pour la boulangerie industrielle. \nSpécialisé dans l'application de revêtements anti-adhérents : Ils traitent les supports de cuisson industriels (filets plats ou alvéolés, plaques, grilles en inox, moules) avec des revêtements spéciaux (silicone, téflon, etc.) pour éviter que la pâte n'accroche lors de la cuisson. Entretien et décapage : Ils assurent la maintenance et le re-revêtement des plaques et moules déjà utilisés par les professionnels. \nVous serez en charge du nettoyage, sablage, décapage des plaques, du brûlage mais ausi de l'application minutieuse des revêtements anti-adhérents. \nManutention physique et gestes répétitifs dans un environnement bruyant et poussiéreux. \nVous travaillez en horaires décalées 6H00 - 14H05 OU 13H55 - 21H45 \nSalaire : 12EUR51 + prime de douche + Prime équipe + prime de salissure\n Le profil recherché\n C'est un métier physique qui exigent de travailler souvent debout, de manipuler des charges et de supporter des environnements contraignants (bruit, chaleur, humidité). Vous êtes reigoureux sur les règles de sécurité, vous avez une bonne résistance physique et vous êtes disponible sur du long terme n'attendez plus !Mes avantages :- Une mutuelle santé / une prévoyance- Un CET, compte épargne temps qui rémunère votre épargne à 5%- Des indemnités de fin de mission à hauteur de 10%- Des chèques cadeaux parrainage jusqu'à 100 euros- Un comité d'entreprise dès le premier mois de mission\n Bienvenue chez Partnaire\n Partnaire, chercheur de talents en CDI, CDD et Intérim, vous propose de nombreuses opportunités d'emploi quel que soit votre métier, votre secteur d'activité et votre expérience.\n Mais aussi...\n CSE CET MUTUELLE",
+   "published": "2026-12-10",
+   "phone": "",
+   "extra": {
+    "employmentType": [
+     "TEMPORARY",
+     "FULL_TIME"
+    ]
+   },
+   "uid": "hellowork:86395039",
+   "distance_km": 19.9,
+   "fp": "a22358194f58a0a4",
+   "also_on": [
+    {
+     "source": "hellowork",
+     "url": "https://www.hellowork.com/fr-fr/emplois/86327058.html"
+    }
+   ],
+   "first_seen": "2026-12-12"
+  },
+  {
+   "source": "hellowork",
+   "source_id": "86392420",
+   "title": "Agent de Production H/F",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86392420.html",
+   "company": "Actual group",
+   "city": "La Chaussée-Saint-Victor",
+   "postal_code": "41260",
+   "lat": null,
+   "lon": null,
+   "contract": "Intérim",
+   "duration": "3 mois",
+   "salary": "12 € / heure",
+   "hours": "",
+   "description": "Les missions du poste\n Devenez l'artisan de la gourmandise à La Chaussée-Saint-Victor ! \nVous aimez quand ça bouge ? Vous voulez voir l'envers du décors de vos pâtisseries préférées ? Notre agence Actual Blois recrute des Agents de production !\nAu coeur des laboratoires modernes (Entremets, Pâtes à choux, Cuisson ou Emballage), vous participez à la magie de la production. \nCréation : Montage, garnissage et glaçage de pâtisseries gourmandes. \nTechnique : Assemblage des produits et pilotage des machines de production. \nQualité : Contrôle rigoureux des produits finis pour garantir le plaisir des clients. \nRigueur : Maintien de la propreté de votre poste de travail (hygiène alimentaire oblige !) \nLes détails pratiques : \nLieu : La Chaussée St Victor \nHoraires : Temps plein en 2x8 (6h-13h45 ou 13h15-21h) Idéal pour équilibrer vie pro et vie perso ! \nContrat : Intérim avec de réelles perspectives de long terme. \nRémunération : 12,50€ de l'heure, prime panier, indemnités de fin de mission et congés payés. \nPourquoi nous rejoindre ? (Le \"Plus\" Actual) \nTravailler avec nous ce n'est pas juste une mission, c'est un boost pour votre quotidien : \nBoostez votre épargne : Un livret CET rémunéré à 12% (placez vos IFM et primes, ça rapporte !) \nAvantages CE : Chèques vacances, chèques cadeaux et offres exclusives toute l'année. \nProximité : Une équipe qui vous écoute vraiment et vous accompagne dans votre carrière. \nVotre futur quotidien \n Le profil recherché\n Vous êtes le candidat idéal si : Vous possédez un BEP:CAP (idéalement en cuisine, pâtisserie ou production) Vous avez une première expérience de 1 à 2 ans en milieu industriel ou artisanal)Vous êtes dynamique, respectueux des règles d'hygiène et vous aimez le travail en équipe. Prêt(e) à mettre la main à la pâte ? Ne laissez pas passer cette occasion de travailler dans un univers qui donne le sourire. Postulez en un clic et rencontrons-nous ! \n Bienvenue chez Actual group\n Devenez l'artisan de la gourmandise à La Chaussée-Saint-Victor !Vous aimez quand ça bouge ? Vous voulez voir l'envers du décors de vos pâtisseries préférées ? Notre agence Actual Blois recrute des Agents de production !",
+   "published": "2026-12-10",
+   "phone": "",
+   "extra": {
+    "employmentType": [
+     "TEMPORARY",
+     "FULL_TIME"
+    ]
+   },
+   "uid": "hellowork:86392420",
+   "distance_km": 3.9,
+   "fp": "ef9eb3366391ad4a",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "source": "hellowork",
+   "source_id": "86384327",
+   "title": "Tuyauteur Soudeur H/F",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86384327.html",
+   "company": "Adwork’s Travail Temporaire",
+   "city": "Le Controis-en-Sologne",
+   "postal_code": "41",
+   "lat": null,
+   "lon": null,
+   "contract": "Intérim",
+   "duration": "18 mois",
+   "salary": "1 800 - 2 000 € / mois",
+   "hours": "",
+   "description": "",
+   "published": "2026-12-10",
+   "phone": "",
+   "extra": {},
+   "uid": "hellowork:86384327",
+   "distance_km": 19.9,
+   "fp": "849f0b6bbcdf14ee",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "source": "hellowork",
+   "source_id": "86326915",
+   "title": "Conducteur de Ligne H/F",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86326915.html",
+   "company": "Partnaire",
+   "city": "La Chapelle-Vendômoise",
+   "postal_code": "41",
+   "lat": null,
+   "lon": null,
+   "contract": "Intérim",
+   "duration": "",
+   "salary": "12,51 - 13 € / heure",
+   "hours": "Travail de jour",
+   "description": "",
+   "published": "2026-12-09",
+   "phone": "",
+   "extra": {},
+   "uid": "hellowork:86326915",
+   "distance_km": 12.6,
+   "fp": "9511e4c8e23e0abe",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "source": "hellowork",
+   "source_id": "86282950",
+   "title": "Opérateur Fraisage & Tournage H/F",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86282950.html",
+   "company": "Avantage Intérim",
+   "city": "La Chaussée-Saint-Victor",
+   "postal_code": "41",
+   "lat": null,
+   "lon": null,
+   "contract": "Intérim",
+   "duration": "",
+   "salary": "12,51 - 13,50 € / heure",
+   "hours": "",
+   "description": "",
+   "published": "2026-12-08",
+   "phone": "",
+   "extra": {},
+   "uid": "hellowork:86282950",
+   "distance_km": 3.9,
+   "fp": "e9c9910d22954472",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "source": "meteojob",
+   "source_id": "58557103",
+   "title": "Paysagiste H/F",
+   "url": "https://www.meteojob.com/jobs/58557103",
+   "company": "Avantage Intérim",
+   "city": "Blois",
+   "postal_code": "41000",
+   "lat": 47.59432,
+   "lon": 1.32912,
+   "contract": "Intérim",
+   "duration": "",
+   "salary": "Salaire non précisé",
+   "hours": "Temps Plein",
+   "description": "Acteur local et indépendant de l'intérim et du recrutement, Avantage Intérim intervient sur l'ensemble des secteurs d'activité hormis le médical. Basée sur des valeurs humaines c'est ainsi que nous pouvons établir une synergie entre nos clients et intérimaires. C'est pourquoi au quotidien nos équipes chargées de recrutement sont à votre écoute.\nAvantage Intérim Blois vous accueille tous les jours du Lundi au Vendredi de 8h à 12h30 et de 13h30 à 18h. Adresse : 146 avenue de Châteaudun - 41000 Blois Téléphone : ***\nNous recherchons un paysagiste pour l'un de nos client qui va avoir un surcroit d'activité, les missions sont les suivantes : Préparer les sols et effectuer les plantations\n Réaliser des travaux de terrassement\n Poser des bordures, pavés et dalles\n Travaux de petite maçonnerie\n Installer des clôtures",
+   "published": "2026-12-08",
+   "phone": "",
+   "extra": {
+    "jobs": [
+     "Ouvrier paysagiste (H/F)",
+     "Paysagiste (H/F)"
+    ]
+   },
+   "uid": "meteojob:58557103",
+   "distance_km": 1.0,
+   "fp": "e10e840bc5ffe64f",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "source": "jobijoba",
+   "source_id": "ed07a3c8dee0095743ec94a353e2ca61",
+   "title": "Manutentionnaire H/F",
+   "url": "https://www.jobijoba.com/fr/annonce/54/ed07a3c8dee0095743ec94a353e2ca61",
+   "company": "CRIT BLOIS",
+   "city": "Mer",
+   "postal_code": "",
+   "lat": null,
+   "lon": null,
+   "contract": "",
+   "duration": "",
+   "salary": "12,51 € de l'heure",
+   "hours": "",
+   "description": "Dans le cadre du développement de son activité, nous recherchons pour notre client, spécialisé dans le secteur de la logistique, un manutentionnaire pour une mission en intérim à Mer - 41500. Vos missions - Effectuer la manutention de marchandises - Charger et décharger des camions - Trier et ranger les produits dans l'entrepôt - Utiliser des engins de manutention (transpalette, chariot élévateur) - Respecter les consignes de sécurité Besoin de conseils pour explorer de nouvelles opportunités ? Faites confiance à Crit ! Nous sommes bien plus qu'une agence d'intérim : toujours à vos côtés pour vous accompagner dans votre projet professionnel, en vous proposant des missions en CDI, CDD, CDI Intérimaire ou Intérim dans des domaines très variés. Partout en France, nos clients, entreprises et organisations partenaires, comptent sur nous pour trouver les talents dont ils ont besoin. Avec plus de 400 nouvelles offres d'emploi disponibles chaque jour sur crit-job.com, vous êtes certain de trouver le poste qui vous correspond. L'inclusion est au coeur de notre démarche. Tous nos postes, à compétences égales, sont ouverts aux candidats en situation de handicap. Alors prêt(e) à travailler à nos côtés ? Profil recherché - Capacité à effectuer des tâches de manutention de manière rigoureuse - Connaissance des règles de sécurité liées à la manutention - Expérience préalable en tant que manutentionnaire appréciée Si vous êtes motivé(e), dynamique et que vous souhaitez vous investir dans une mission de manutention, n'hésitez pas à postuler !",
+   "published": "2026-12-09",
+   "phone": "",
+   "extra": {
+    "metier": "Manutentionnaire",
+    "first_published": "2026-04-12"
+   },
+   "uid": "jobijoba:ed07a3c8dee0095743ec94a353e2ca61",
+   "distance_km": 18.4,
+   "fp": "b4cd8324915b7a3e",
+   "also_on": [
+    {
+     "source": "jobijoba",
+     "url": "https://www.jobijoba.com/fr/annonce/54/55ec50fde2f000e962fa7394d6a982da"
+    }
+   ],
+   "first_seen": "2026-12-12"
+  },
+  {
+   "source": "jobijoba",
+   "source_id": "db14139cc2d5a7d94f7f17bab6cb033d",
+   "title": "Manutentionnaire - Cariste H/F",
+   "url": "https://www.jobijoba.com/fr/annonce/54/db14139cc2d5a7d94f7f17bab6cb033d",
+   "company": "Start People",
+   "city": "Mer",
+   "postal_code": "",
+   "lat": null,
+   "lon": null,
+   "contract": "Intérim",
+   "duration": "",
+   "salary": "12,51 € de l'heure",
+   "hours": "",
+   "description": "Manutentionnaire / Cariste (H/F) \nDescription du poste Start People recrute des Manutentionnaires / Caristes à Mer. Vous intervenez au service Expédition ou Réception pour charger et décharger des camions. Expérience professionnelle requise : Non communiqué Missions principales Au quotidien, vos missions sont les suivantes : \n-Charger et décharger les camions. \n-Manutentionner des produits encombrants, de gros volume ou hors gabarit. \nLes horaires sont organisés en équipe du matin, de l'après-midi, de nuit ou de journée, selon les besoins. Des tickets restaurant ou une indemnité de repas sont prévus selon les horaires.",
+   "published": "2026-12-12",
+   "phone": "",
+   "extra": {
+    "metier": "Manutentionnaire cariste",
+    "first_published": "2026-12-12"
+   },
+   "uid": "jobijoba:db14139cc2d5a7d94f7f17bab6cb033d",
+   "distance_km": 18.4,
+   "fp": "7781a73772541f74",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "source": "jobijoba",
+   "source_id": "227a8f04b0783ba0a24cc1edbc94ad0a",
+   "title": "Agent de Tri H/F",
+   "url": "https://www.jobijoba.com/fr/annonce/54/227a8f04b0783ba0a24cc1edbc94ad0a",
+   "company": "Start People",
+   "city": "Mer",
+   "postal_code": "",
+   "lat": null,
+   "lon": null,
+   "contract": "Intérim",
+   "duration": "",
+   "salary": "12,51 € de l'heure",
+   "hours": "",
+   "description": "Agent de tri (H/F) \nDescription du poste Start People recrute des agents de tri (H/F) pour une entreprise spécialisée dans l'entreposage et l'acheminement de colis. Vous pouvez être affecté(e) au service expéditions ou au service réceptions. Expérience professionnelle requise : Non communiqué Missions principales Au quotidien, vous prenez en charge les opérations suivantes : \n-Charger et décharger les camions. \n-Trier et répartir les colis. \n-Effectuer des opérations de port de charges. \nLes horaires sont organisés selon les équipes suivantes : \n-Du mardi au vendredi, de 09h45 à 17h30, et le samedi, de 06h45 à 13h45. \n-Du lundi au vendredi, de 19h45 à 03h45.",
+   "published": "2026-12-10",
+   "phone": "",
+   "extra": {
+    "metier": "Agent de tri",
+    "first_published": "2026-12-10"
+   },
+   "uid": "jobijoba:227a8f04b0783ba0a24cc1edbc94ad0a",
+   "distance_km": 18.4,
+   "fp": "0e189aae0855e1a1",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "source": "jobijoba",
+   "source_id": "350111fc4f4198a02dd4671c7a330c4d",
+   "title": "Agent de production H/F",
+   "url": "https://www.jobijoba.com/fr/annonce/54/350111fc4f4198a02dd4671c7a330c4d",
+   "company": "CRIT BLOIS",
+   "city": "Blois",
+   "postal_code": "",
+   "lat": null,
+   "lon": null,
+   "contract": "Intérim",
+   "duration": "",
+   "salary": "",
+   "hours": "",
+   "description": "A propos de l'entreprise :\nBesoin de conseils pour explorer de nouvelles opportunités ? Faites confiance à Crit !\nNous sommes bien plus qu'une agence d'intérim : toujours à vos côtés pour vous accompagner dans votre projet professionnel, en vous proposant des missions en CDI, CDD, CDI Intérimaire ou Intérim dans des domaines très variés.\nPartout en France, nos clients, entreprises et organisations partenaires, comptent sur nous pour trouver les talents dont ils ont besoin. Avec plus de 400 nouvelles offres d'emploi disponibles chaque jour sur crit-job, vous êtes certain de trouver le poste qui vous correspond.\nL'inclusion est au coeur de notre démarche. Tous nos postes, à compétences égales, sont ouverts aux candidats en situation de handicap.\nAlors prêt(e) à travailler à nos côtés ?\nA propos du poste :\nDans le cadre du développement de son activité, nous recherchons pour notre client, spécialisé dans le secteur agro alimentaire, des agents de production à Blois \nVos missions\n- Assurer les tâches de production selon les consignes établies\n- Contrôler la qualité des produits fabriqués\n- Respecter les normes de sécurité et d'hygiène en vigueur\n- Participer à la maintenance de premier niveau des équipements\nProfil recherché :",
+   "published": "2026-12-10",
+   "phone": "",
+   "extra": {
+    "metier": "Agent de production",
+    "first_published": "2026-12-10"
+   },
+   "uid": "jobijoba:350111fc4f4198a02dd4671c7a330c4d",
+   "distance_km": 0.0,
+   "fp": "165642ae9559182a",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "source": "jobijoba",
+   "source_id": "779032bf2e52042687b9913579520353",
+   "title": "Agent de fabrication H/F",
+   "url": "https://www.jobijoba.com/fr/annonce/54/779032bf2e52042687b9913579520353",
+   "company": "CRIT BLOIS",
+   "city": "Blois",
+   "postal_code": "",
+   "lat": null,
+   "lon": null,
+   "contract": "Intérim",
+   "duration": "",
+   "salary": "",
+   "hours": "",
+   "description": "A propos de l'entreprise :\nBesoin de conseils pour explorer de nouvelles opportunités ? Faites confiance à Crit !\nNous sommes bien plus qu'une agence d'intérim : toujours à vos côtés pour vous accompagner dans votre projet professionnel, en vous proposant des missions en CDI, CDD, CDI Intérimaire ou Intérim dans des domaines très variés.\nPartout en France, nos clients, entreprises et organisations partenaires, comptent sur nous pour trouver les talents dont ils ont besoin. Avec plus de 400 nouvelles offres d'emploi disponibles chaque jour sur crit-job, vous êtes certain de trouver le poste qui vous correspond.\nL'inclusion est au coeur de notre démarche. Tous nos postes, à compétences égales, sont ouverts aux candidats en situation de handicap.\nAlors prêt(e) à travailler à nos côtés ?\nA propos du poste :\nDans le cadre du développement de son activité, nous recherchons pour notre client, spécialisé dans le secteur de la production industrielle, un Agent de fabrication à Blois (41000) en contrat intérimaire d'une durée d'un mois.*\n- Assurer la production sur chaîne\n- Contrôler la qualité des produits fabriqués\n- Respecter les consignes de sécurité et d'hygiène\n- Participer à la maintenance de premier niveau des équipements\nProfil recherché :",
+   "published": "2026-12-07",
+   "phone": "",
+   "extra": {
+    "metier": "Agent de fabrication",
+    "first_published": "2026-12-07"
+   },
+   "uid": "jobijoba:779032bf2e52042687b9913579520353",
+   "distance_km": 0.0,
+   "fp": "63117d0f8a889270",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "source": "jobijoba",
+   "source_id": "0173d4557d66045515a308b9b8222a06",
+   "title": "agent de conditionnement H/F",
+   "url": "https://www.jobijoba.com/fr/annonce/54/0173d4557d66045515a308b9b8222a06",
+   "company": "CRIT BLOIS",
+   "city": "Blois",
+   "postal_code": "",
+   "lat": null,
+   "lon": null,
+   "contract": "Intérim",
+   "duration": "",
+   "salary": "",
+   "hours": "",
+   "description": "A propos de l'entreprise :\nBesoin de conseils pour explorer de nouvelles opportunités ? Faites confiance à Crit !\nNous sommes bien plus qu'une agence d'intérim : toujours à vos côtés pour vous accompagner dans votre projet professionnel, en vous proposant des missions en CDI, CDD, CDI Intérimaire ou Intérim dans des domaines très variés.\nPartout en France, nos clients, entreprises et organisations partenaires, comptent sur nous pour trouver les talents dont ils ont besoin. Avec plus de 400 nouvelles offres d'emploi disponibles chaque jour sur crit-job, vous êtes certain de trouver le poste qui vous correspond.\nL'inclusion est au coeur de notre démarche. Tous nos postes, à compétences égales, sont ouverts aux candidats en situation de handicap.\nAlors prêt(e) à travailler à nos côtés ?\nA propos du poste :\nDans le cadre du développement de son activité, nous recherchons pour notre client, spécialisé dans le secteur du conditionnement, un agent de conditionnement à Blois \nVos missions\n- Assurer le conditionnement des produits selon les normes établies\n- Contrôler la qualité des produits conditionnés\n- Respecter les consignes de sécurité et d'hygiène\n- Participer à la gestion des stocks\n- Effectuer la maintenance de premier niveau des équipements de conditionnement\nProfil recherché :",
+   "published": "2026-12-07",
+   "phone": "",
+   "extra": {
+    "metier": "Agent de conditionnement",
+    "first_published": "2026-12-07"
+   },
+   "uid": "jobijoba:0173d4557d66045515a308b9b8222a06",
+   "distance_km": 0.0,
+   "fp": "0d3908372a2caf9b",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "source": "jobijoba",
+   "source_id": "e36bd124df8508095f154422d8fdaae9",
+   "title": "Responsable d'Exploitation en Reconversion H/F",
+   "url": "https://www.jobijoba.com/fr/annonce/54/e36bd124df8508095f154422d8fdaae9",
+   "company": "Aquila Rh",
+   "city": "Blois",
+   "postal_code": "",
+   "lat": null,
+   "lon": null,
+   "contract": "",
+   "duration": "",
+   "salary": "De 50 000 € à 100 000 € par an",
+   "hours": "",
+   "description": "Vous êtes actuellement Responsable d'exploitation dans le secteur du transport ou de la logistique ? - Développer votre portefeuille clients dans les",
+   "published": "2026-12-09",
+   "phone": "",
+   "extra": {
+    "metier": "Responsable exploitation"
+   },
+   "uid": "jobijoba:e36bd124df8508095f154422d8fdaae9",
+   "distance_km": 0.0,
+   "fp": "0f2978eb1e323ace",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "source": "jobijoba",
+   "source_id": "19d3bc0f3a37c94d33dd2392f8322705",
+   "title": "Neuropsychologue",
+   "url": "https://www.jobijoba.com/fr/annonce/54/19d3bc0f3a37c94d33dd2392f8322705",
+   "company": "groupe-vyv",
+   "city": "Blois",
+   "postal_code": "",
+   "lat": null,
+   "lon": null,
+   "contract": "Intérim",
+   "duration": "",
+   "salary": "",
+   "hours": "",
+   "description": "de restitutions écrites et orales à l’issue de chaque bilan. * Organisation de restitutions tripartites avec les prescripteurs et les bénéficiaires. *",
+   "published": "2026-12-10",
+   "phone": "",
+   "extra": {
+    "metier": "Neuropsychologue"
+   },
+   "uid": "jobijoba:19d3bc0f3a37c94d33dd2392f8322705",
+   "distance_km": 0.0,
+   "fp": "b9d91066240bff97",
    "first_seen": "2026-12-12"
   },
   {
