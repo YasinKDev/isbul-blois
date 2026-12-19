@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T10:41:17+00:00",
+ "updated": "2026-12-19T16:14:42+00:00",
  "offers": [
   {
    "source": "francetravail",
@@ -688,6 +688,381 @@
    "uid": "jobijoba:622491b54e107083df9a48be5c4c5c19",
    "distance_km": 0.0,
    "fp": "547499a82ede9921",
+   "first_seen": "2026-12-19"
+  },
+  {
+   "source": "francetravail",
+   "source_id": "9937476",
+   "title": "Infirmier de bloc opératoire - IBODE ou IBO - H/F",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9937476",
+   "company": "",
+   "city": "Blois",
+   "postal_code": "41",
+   "lat": null,
+   "lon": null,
+   "contract": "Intérim",
+   "duration": "",
+   "salary": "",
+   "hours": "Non renseigné",
+   "description": "Nous recherchons un(e) Infirmier(e) de Bloc Opératoire Diplômé(e) d'État (IBODE) ou un(e) Infirmier(e) Diplômé(e) d'État (IDE) justifiant d'une expérience confirmée au bloc opératoire, pour des...",
+   "published": "2026-12-19",
+   "phone": "",
+   "extra": {
+    "origin": "DIRECTEMPLOI"
+   },
+   "uid": "francetravail:9937476",
+   "distance_km": 0.0,
+   "fp": "8ee0fa6d27d69dc7",
+   "first_seen": "2026-12-19"
+  },
+  {
+   "source": "francetravail",
+   "source_id": "9934790",
+   "title": "Conducteur/receveur de bus (H/F/D)",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9934790",
+   "company": "",
+   "city": "Blois",
+   "postal_code": "41",
+   "lat": null,
+   "lon": null,
+   "contract": "Intérim",
+   "duration": "",
+   "salary": "",
+   "hours": "Non renseigné",
+   "description": "Vous êtes à la recherche d'une opportunité professionnelle dans le secteur du transport urbain ?\nNotre client, spécialisé dans le réseau de transport urbain recrute un(e) conducteur(trice) de bus.\nEn...",
+   "published": "2026-12-19",
+   "phone": "",
+   "extra": {
+    "origin": "DIRECTEMPLOI"
+   },
+   "uid": "francetravail:9934790",
+   "distance_km": 0.0,
+   "fp": "e17214d72842e17e",
+   "first_seen": "2026-12-19"
+  },
+  {
+   "source": "francetravail",
+   "source_id": "9934756",
+   "title": "Conducteur Conditionnement (H/F/D)",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9934756",
+   "company": "",
+   "city": "Blois",
+   "postal_code": "41",
+   "lat": null,
+   "lon": null,
+   "contract": "Intérim",
+   "duration": "",
+   "salary": "",
+   "hours": "Non renseigné",
+   "description": "L'un de nos client situé sur Blois recherche son futur (e) Conducteur conditionnement (H/F) !\nLes principales missions sont :\nPiloter les machines en respectant les cadences et les règles de...",
+   "published": "2026-12-19",
+   "phone": "",
+   "extra": {
+    "origin": "DIRECTEMPLOI"
+   },
+   "uid": "francetravail:9934756",
+   "distance_km": 0.0,
+   "fp": "b10e58e8d6aed074",
+   "also_on": [
+    {
+     "source": "jobijoba",
+     "url": "https://www.jobijoba.com/fr/annonce/54/46123dc4e554afb39ca07c35f8808516"
+    }
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "source": "francetravail",
+   "source_id": "9934960",
+   "title": "CARISTE 5 (H/F) (H/F/D)",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9934960",
+   "company": "",
+   "city": "Blois",
+   "postal_code": "41",
+   "lat": null,
+   "lon": null,
+   "contract": "Intérim",
+   "duration": "",
+   "salary": "",
+   "hours": "Non renseigné",
+   "description": "Notre client, spécialisé dans l'industrie agroalimentaire recrute dans le cadre de son développement un(e) CARISTE 5 - GERBAGE à 10 M.\nSamsic Emploi est un réseau d'agences d'intérim, implanté dans...",
+   "published": "2026-12-19",
+   "phone": "",
+   "extra": {
+    "origin": "DIRECTEMPLOI"
+   },
+   "uid": "francetravail:9934960",
+   "distance_km": 0.0,
+   "fp": "63473409610b29b1",
+   "first_seen": "2026-12-19"
+  },
+  {
+   "source": "francetravail",
+   "source_id": "217TQBY",
+   "title": "Planificateur (H/F)",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/217TQBY",
+   "company": "PARTNAIRE",
+   "city": "Villebarou",
+   "postal_code": "41",
+   "lat": null,
+   "lon": null,
+   "contract": "CDD",
+   "duration": "",
+   "salary": "",
+   "hours": "Temps plein",
+   "description": "Le cabinet Partnaire CDI de BLOIS, recherche pour le compte d'un de ses clients, spécialisé dans le domaine cosmétique, un PLANIFICATEUR (H/F) en CDD, dans le cadre d'une mission de remplacement...",
+   "published": "2026-12-18",
+   "phone": "",
+   "extra": {
+    "origin": "France Travail"
+   },
+   "uid": "francetravail:217TQBY",
+   "distance_km": 4.3,
+   "fp": "97e8d06ffc33e457",
+   "first_seen": "2026-12-19"
+  },
+  {
+   "source": "francetravail",
+   "source_id": "217VLRW",
+   "title": "MÉCANICIEN PL H/F",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/217VLRW",
+   "company": "CRIT INTERIM",
+   "city": "Blois",
+   "postal_code": "41",
+   "lat": null,
+   "lon": null,
+   "contract": "Intérim",
+   "duration": "",
+   "salary": "",
+   "hours": "Temps plein",
+   "description": "Notre agence CRIT Blois recherche un Mécanicien Poids Lourds H/F pour une mission longue durée sur le secteur de Blois (41).\n Vos missions\nRattaché(e) au Responsable d'Atelier, vous assurez la...",
+   "published": "2026-12-18",
+   "phone": "",
+   "extra": {
+    "origin": "France Travail"
+   },
+   "uid": "francetravail:217VLRW",
+   "distance_km": 0.0,
+   "fp": "fcb14003e8ec34c3",
+   "first_seen": "2026-12-19"
+  },
+  {
+   "source": "francetravail",
+   "source_id": "217TQCS",
+   "title": "Peintre automobile carrosserie (H/F)",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/217TQCS",
+   "company": "PARTNAIRE 41",
+   "city": "Blois",
+   "postal_code": "41",
+   "lat": null,
+   "lon": null,
+   "contract": "Intérim",
+   "duration": "",
+   "salary": "",
+   "hours": "Temps plein",
+   "description": "Nous recherchons pour notre client, spécialisé dans la vente et la réparation de véhicules légers et basé sur Blois, un carrossier/peintre (H/F) dès que possible\nVotre quotidien s'articule autour de...",
+   "published": "2026-12-18",
+   "phone": "",
+   "extra": {
+    "origin": "France Travail"
+   },
+   "uid": "francetravail:217TQCS",
+   "distance_km": 0.0,
+   "fp": "8d7fd2c445eddf84",
+   "first_seen": "2026-12-19"
+  },
+  {
+   "source": "francetravail",
+   "source_id": "217RRVN",
+   "title": "Hôte de caisse H/F",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/217RRVN",
+   "company": "CRIT INTERIM",
+   "city": "Villebarou",
+   "postal_code": "41",
+   "lat": null,
+   "lon": null,
+   "contract": "Intérim",
+   "duration": "",
+   "salary": "",
+   "hours": "Temps plein",
+   "description": "Dans le cadre du développement de son activité, nous recherchons pour notre client, spécialisé dans le secteur de la distribution de matériaux de construction et de bricolage, un hôte de caisse en...",
+   "published": "2026-12-16",
+   "phone": "",
+   "extra": {
+    "origin": "France Travail"
+   },
+   "uid": "francetravail:217RRVN",
+   "distance_km": 4.3,
+   "fp": "dacd807626038040",
+   "first_seen": "2026-12-19"
+  },
+  {
+   "source": "francetravail",
+   "source_id": "217RKZJ",
+   "title": "Manutentionnaire de colis (H/F)",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/217RKZJ",
+   "company": "CRIT INTERIM",
+   "city": "Blois",
+   "postal_code": "41",
+   "lat": null,
+   "lon": null,
+   "contract": "Intérim",
+   "duration": "",
+   "salary": "",
+   "hours": "Temps plein",
+   "description": "Tu es du matin ou de l'après midi et tu veux bosser dans une équipe dynamique ?\nNotre client, expert en logistique et transport, cherche un Agent de Tri à Mer (41500) pour un contrat en intérim pour...",
+   "published": "2026-12-15",
+   "phone": "",
+   "extra": {
+    "origin": "France Travail"
+   },
+   "uid": "francetravail:217RKZJ",
+   "distance_km": 0.0,
+   "fp": "e8f9721567803117",
+   "first_seen": "2026-12-19"
+  },
+  {
+   "source": "jobijoba",
+   "source_id": "15201999ad2adc1ce23ced52ee7d19f9",
+   "title": "Manutentionnaire de colis (H/F)",
+   "url": "https://www.jobijoba.com/fr/annonce/54/15201999ad2adc1ce23ced52ee7d19f9",
+   "company": "CRIT BLOIS",
+   "city": "Blois",
+   "postal_code": "",
+   "lat": null,
+   "lon": null,
+   "contract": "",
+   "duration": "",
+   "salary": "22 000 € par an",
+   "hours": "",
+   "description": "Tu es du matin ou de l'après midi et tu veux bosser dans une équipe dynamique ? Notre client, expert en logistique et transport, cherche un Agent de Tri à Mer (41500) pour un contrat en intérim pour des horaires de nuit ! Tes missions : Enregistrer les colis avec soin Préparer les envois (mise sous pli) rapidement Scanner les articles efficacement Compter les produits avec rigueur Décharger et ranger les marchandises Effectuer diverses tâches de manutention Vérifier que tout est conforme et prêt à partir Ce que tu gagnes chez CRIT : Taux horaire fixe 10% de fin de mission 10% congés payés Compte Épargne Temps à débloquer quand tu veux Acompte de paie dispo chaque semaine si besoin Aides pratiques via FASTT (mutuelle, logement, garde d'enfants) Application My Crit pour suivre ta mission facilement CSE avec plein d'avantages (cartes cadeaux, chèques vacances) Prêt(e) à relever le défi ? Postule vite, on t'attend ! Besoin de conseils pour explorer de nouvelles opportunités ? Faites confiance à Crit ! Nous sommes bien plus qu'une agence d'intérim : toujours à vos côtés pour vous accompagner dans votre projet professionnel, en vous proposant des missions en CDI, CDD, CDI Intérimaire ou Intérim dans des domaines très variés. Partout en France, nos clients, entreprises et organisations partenaires, comptent sur nous pour trouver les talents dont ils ont besoin. Avec plus de 400 nouvelles offres d'emploi - Expérience de 0 à 1 an dans le domaine de la logistique - Capacité à travailler en équipe - Rigoureux(se) et organisé(e) Motivé(e) pour rejoindre une équipe dynamique à Mer (41500) ? Envoyez-nous vite votre CV !",
+   "published": "2026-12-16",
+   "phone": "",
+   "extra": {
+    "metier": "Manutentionnaire",
+    "first_published": "2026-05-31"
+   },
+   "uid": "jobijoba:15201999ad2adc1ce23ced52ee7d19f9",
+   "distance_km": 0.0,
+   "fp": "fb77310c60a5d649",
+   "also_on": [
+    {
+     "source": "jobijoba",
+     "url": "https://www.jobijoba.com/fr/annonce/54/9606192aa2b0a36c87606373deeb7f63"
+    }
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "source": "jobijoba",
+   "source_id": "bbca5b0565d3b78756d25e53cc7f6b2f",
+   "title": "Acheteur Conseil H/F",
+   "url": "https://www.jobijoba.com/fr/annonce/54/bbca5b0565d3b78756d25e53cc7f6b2f",
+   "company": "LHH",
+   "city": "Mer",
+   "postal_code": "",
+   "lat": null,
+   "lon": null,
+   "contract": "",
+   "duration": "",
+   "salary": "",
+   "hours": "",
+   "description": "Ce poste d'acheteur implique la gestion des achats de matières premières et d'emballages , la veille marché, la négociation avec les fournisseurs et la",
+   "published": "2026-12-19",
+   "phone": "",
+   "extra": {
+    "metier": "Acheteur"
+   },
+   "uid": "jobijoba:bbca5b0565d3b78756d25e53cc7f6b2f",
+   "distance_km": 18.4,
+   "fp": "4d36dd91bc1c5f75",
+   "also_on": [
+    {
+     "source": "jobijoba",
+     "url": "https://www.jobijoba.com/fr/annonce/54/72690090d060e1c43e8df28cf773916c"
+    }
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "source": "jobijoba",
+   "source_id": "e459e7db24ccf2d1624f0e61e571c85b",
+   "title": "Acheteur Matières Premières (H/F)",
+   "url": "https://www.jobijoba.com/fr/annonce/54/e459e7db24ccf2d1624f0e61e571c85b",
+   "company": "LHH",
+   "city": "Mer",
+   "postal_code": "",
+   "lat": null,
+   "lon": null,
+   "contract": "",
+   "duration": "",
+   "salary": "",
+   "hours": "",
+   "description": "Management de transition, et évaluation d'expert.E.S, cadres et dirigeant.E.S, recherche pour son client un Acheteur Matières Premières et Emballages",
+   "published": "2026-12-19",
+   "phone": "",
+   "extra": {
+    "metier": "Acheteur"
+   },
+   "uid": "jobijoba:e459e7db24ccf2d1624f0e61e571c85b",
+   "distance_km": 18.4,
+   "fp": "2474b45992f9d626",
+   "also_on": [
+    {
+     "source": "jobijoba",
+     "url": "https://www.jobijoba.com/fr/annonce/54/fe377f23cb0d873b5227faa3ef4acc8b"
+    }
+   ],
+   "first_seen": "2026-12-19"
+  },
+  {
+   "source": "jobijoba",
+   "source_id": "c2bb225421a6f0812758f8113ae48a1d",
+   "title": "Chaudronnier H/F",
+   "url": "https://www.jobijoba.com/fr/annonce/54/c2bb225421a6f0812758f8113ae48a1d",
+   "company": "Aderim",
+   "city": "Blois",
+   "postal_code": "",
+   "lat": null,
+   "lon": null,
+   "contract": "Intérim",
+   "duration": "",
+   "salary": "De 12,36 € à 13,5 € de l'heure",
+   "hours": "",
+   "description": "une PME régionale avant de développer ses agences dans le reste de la France. Réseau Français indépendant et généraliste de travail temporaire, ADERIM",
+   "published": "2026-12-19",
+   "phone": "",
+   "extra": {
+    "metier": "Chaudronnier"
+   },
+   "uid": "jobijoba:c2bb225421a6f0812758f8113ae48a1d",
+   "distance_km": 0.0,
+   "fp": "5b7b6f317f20ffe0",
+   "first_seen": "2026-12-19"
+  },
+  {
+   "source": "jobijoba",
+   "source_id": "0a67f64b06b3080fa89c54102438f3d2",
+   "title": "Médecins neurologues h/f F/H",
+   "url": "https://www.jobijoba.com/fr/annonce/54/0a67f64b06b3080fa89c54102438f3d2",
+   "company": "Appel Médical",
+   "city": "Blois",
+   "postal_code": "",
+   "lat": null,
+   "lon": null,
+   "contract": "Intérim",
+   "duration": "",
+   "salary": "",
+   "hours": "",
+   "description": "est un établissement médical situé à BLOIS, offrant une gamme complète de services de santé de qualité aux patients. En voiture, un parking gratuit vous",
+   "published": "2026-12-18",
+   "phone": "",
+   "extra": {
+    "metier": "Neurologue"
+   },
+   "uid": "jobijoba:0a67f64b06b3080fa89c54102438f3d2",
+   "distance_km": 0.0,
+   "fp": "a9c57e0e83f2f466",
    "first_seen": "2026-12-19"
   },
   {
